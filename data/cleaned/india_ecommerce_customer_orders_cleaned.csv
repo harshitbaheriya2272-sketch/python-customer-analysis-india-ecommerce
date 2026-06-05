@@ -1,0 +1,623 @@
+order_id,customer_id,order_date,region,city,customer_segment,category,order_value,discount_pct,payment_mode,delivery_status,days_to_deliver,customer_rating,acquisition_channel,gross_revenue,discount_amount,net_revenue,return_flag,cancel_flag,month,quarter
+ORD10434,CUST1131,2025-01-01,East,Patna,New,Home & Kitchen,2545.04,4.2,UPI,Delivered,4.0,3.0,Youtube,2545.04,106.89,2438.15,0,0,2025-01,Q1
+ORD10017,CUST1071,2025-01-02,South,Chennai,New,Grocery,2156.87,26.0,WALLET,Delivered,6.0,4.0,Referral,2156.87,560.79,1596.08,0,0,2025-01,Q1
+ORD10259,CUST1027,2025-01-02,South,Kochi,Returning,Grocery,1733.18,14.8,UPI,Delivered,2.0,3.0,Email,1733.18,256.51,1476.67,0,0,2025-01,Q1
+ORD10337,CUST1023,2025-01-03,West,Ahmedabad,New,Electronics,11428.39,10.1,NET BANKING,Delivered,2.0,4.0,Youtube,11428.39,1154.27,10274.12,0,0,2025-01,Q1
+ORD10059,CUST1169,2025-01-04,West,Pune,Loyal,Grocery,890.32,9.6,Credit Card,Delivered,4.0,4.0,Referral,890.32,85.47,804.85,0,0,2025-01,Q1
+ORD10183,CUST1009,2025-01-04,West,Ahmedabad,Returning,Grocery,323.68,12.6,Credit Card,Delivered,8.0,2.0,Instagram,323.68,40.78,282.9,0,0,2025-01,Q1
+ORD10586,CUST1047,2025-01-04,East,Bhubaneswar,New,Fashion,2349.97,6.9,WALLET,Delivered,9.0,4.0,Youtube,2349.97,162.15,2187.82,0,0,2025-01,Q1
+ORD10028,CUST1175,2025-01-05,South,Hyderabad,Loyal,Electronics,25060.75,12.9,Debit Card,Delivered,9.0,4.0,Marketplace,25060.75,3232.84,21827.91,0,0,2025-01,Q1
+ORD10265,CUST1039,2025-01-05,South,Kochi,New,Electronics,10902.8,8.0,UPI,Delivered,7.0,3.0,Email,10902.8,872.22,10030.58,0,0,2025-01,Q1
+ORD10322,CUST1058,2025-01-05,West,Surat,Loyal,Beauty,1145.18,12.1,Credit Card,Delivered,9.0,4.0,Referral,1145.18,138.57,1006.61,0,0,2025-01,Q1
+ORD10386,CUST1076,2025-01-05,North,Jaipur,Loyal,Electronics,22814.6,17.2,WALLET,Delivered,3.0,2.0,Referral,22814.6,3924.11,18890.49,0,0,2025-01,Q1
+ORD10515,CUST1016,2025-01-05,West,Mumbai,Returning,Fashion,4029.27,12.5,COD,Delivered,3.0,2.0,Email,4029.27,503.66,3525.61,0,0,2025-01,Q1
+ORD10590,CUST1163,2025-01-06,North,Jaipur,New,Home & Kitchen,5467.88,10.7,COD,Returned,,3.0,Marketplace,5467.88,585.06,0.0,1,0,2025-01,Q1
+ORD10310,CUST1018,2025-01-07,East,Bhubaneswar,New,Electronics,14151.29,20.8,WALLET,Returned,,2.0,Youtube,14151.29,2943.47,0.0,1,0,2025-01,Q1
+ORD10047,CUST1139,2025-01-08,South,Bengaluru,Returning,Electronics,5673.84,13.3,Debit Card,Returned,,2.0,Instagram,5673.84,754.62,0.0,1,0,2025-01,Q1
+ORD10474,CUST1027,2025-01-08,South,Kochi,Returning,Fashion,974.18,26.1,Credit Card,Delivered,9.0,3.0,Email,974.18,254.26,719.92,0,0,2025-01,Q1
+ORD10620,CUST1168,2025-01-08,South,Kochi,New,Electronics,21939.37,0.0,WALLET,Delivered,4.0,4.0,Referral,21939.37,0.0,21939.37,0,0,2025-01,Q1
+ORD10166,CUST1049,2025-01-09,South,Kochi,New,Sports,4486.63,19.2,Credit Card,Delivered,5.0,4.0,Referral,4486.63,861.43,3625.2,0,0,2025-01,Q1
+ORD10338,CUST1052,2025-01-10,South,Kochi,New,Beauty,2859.19,13.0,WALLET,Delivered,2.0,3.0,Google Search,2859.19,371.69,2487.5,0,0,2025-01,Q1
+ORD10417,CUST1043,2025-01-10,South,Hyderabad,New,Electronics,5796.83,13.9,UPI,Delivered,6.0,4.0,Instagram,5796.83,805.76,4991.07,0,0,2025-01,Q1
+ORD10164,CUST1101,2025-01-12,West,Mumbai,Returning,Home & Kitchen,6713.01,6.9,Debit Card,Returned,,3.0,Youtube,6713.01,463.2,0.0,1,0,2025-01,Q1
+ORD10593,CUST1044,2025-01-14,South,Bengaluru,Returning,Home & Kitchen,6112.09,8.9,COD,Delivered,6.0,5.0,Instagram,6112.09,543.98,5568.11,0,0,2025-01,Q1
+ORD10195,CUST1020,2025-01-16,North,Chandigarh,Returning,Fashion,3936.43,5.6,COD,Delivered,6.0,4.0,Referral,3936.43,220.44,3715.99,0,0,2025-01,Q1
+ORD10319,CUST1095,2025-01-16,East,Guwahati,Returning,Grocery,1336.05,10.6,Debit Card,Delivered,5.0,4.0,Instagram,1336.05,141.62,1194.43,0,0,2025-01,Q1
+ORD10405,CUST1051,2025-01-16,North,Lucknow,New,Fashion,4476.14,6.0,NET BANKING,Delivered,8.0,3.0,Instagram,4476.14,268.57,4207.57,0,0,2025-01,Q1
+ORD10520,CUST1071,2025-01-16,South,Chennai,New,Grocery,1619.61,25.4,NET BANKING,Returned,,3.0,Referral,1619.61,411.38,0.0,1,0,2025-01,Q1
+ORD10228,CUST1027,2025-01-17,South,Kochi,Returning,Beauty,2029.28,16.0,Debit Card,Delivered,9.0,5.0,Email,2029.28,324.68,1704.6,0,0,2025-01,Q1
+ORD10528,CUST1167,2025-01-17,North,Lucknow,Returning,Fashion,4318.8,6.4,UPI,Delivered,8.0,3.0,Instagram,4318.8,276.4,4042.4,0,0,2025-01,Q1
+ORD10557,CUST1156,2025-01-17,East,Patna,New,Fashion,3136.88,14.0,COD,Delivered,6.0,3.0,Email,3136.88,439.16,2697.72,0,0,2025-01,Q1
+ORD10278,CUST1091,2025-01-18,North,Jaipur,Returning,Electronics,5954.75,0.0,WALLET,Delivered,5.0,4.0,Google Search,5954.75,0.0,5954.75,0,0,2025-01,Q1
+ORD10297,CUST1167,2025-01-18,North,Lucknow,Returning,Beauty,830.63,0.0,UPI,Delivered,6.0,3.0,Instagram,830.63,0.0,830.63,0,0,2025-01,Q1
+ORD10433,CUST1127,2025-01-18,North,Chandigarh,Returning,Fashion,1326.85,1.6,NET BANKING,Returned,,1.0,Marketplace,1326.85,21.23,0.0,1,0,2025-01,Q1
+ORD10587,CUST1061,2025-01-18,North,Delhi,Returning,Beauty,952.9,13.3,UPI,Returned,,2.0,Instagram,952.9,126.74,0.0,1,0,2025-01,Q1
+ORD10209,CUST1103,2025-01-19,East,Bhubaneswar,Returning,Home & Kitchen,8356.36,7.7,Debit Card,Returned,,1.0,Google Search,8356.36,643.44,0.0,1,0,2025-01,Q1
+ORD10260,CUST1063,2025-01-19,North,Delhi,Returning,Electronics,9880.28,9.7,NET BANKING,Returned,,1.0,Email,9880.28,958.39,0.0,1,0,2025-01,Q1
+ORD10285,CUST1049,2025-01-20,South,Kochi,New,Grocery,2053.44,6.7,UPI,Delivered,3.0,4.0,Referral,2053.44,137.58,1915.86,0,0,2025-01,Q1
+ORD10006,CUST1078,2025-01-21,West,Ahmedabad,New,Beauty,2838.49,16.7,WALLET,Delivered,8.0,3.0,Instagram,2838.49,474.03,2364.46,0,0,2025-01,Q1
+ORD10381,CUST1046,2025-01-21,North,Lucknow,New,Sports,908.58,15.4,Debit Card,Delivered,8.0,3.0,Youtube,908.58,139.92,768.66,0,0,2025-01,Q1
+ORD10416,CUST1106,2025-01-21,North,Jaipur,New,Electronics,2757.8,18.1,UPI,Delivered,4.0,4.0,Marketplace,2757.8,499.16,2258.64,0,0,2025-01,Q1
+ORD10532,CUST1028,2025-01-21,North,Chandigarh,New,Fashion,4203.25,23.3,NET BANKING,Delivered,8.0,4.0,Email,4203.25,979.36,3223.89,0,0,2025-01,Q1
+ORD10075,CUST1153,2025-01-22,West,Surat,Returning,Home & Kitchen,4485.78,12.6,NET BANKING,Delivered,9.0,5.0,Marketplace,4485.78,565.21,3920.57,0,0,2025-01,Q1
+ORD10410,CUST1011,2025-01-22,West,Ahmedabad,Returning,Electronics,12625.66,18.6,NET BANKING,Delivered,5.0,4.0,Email,12625.66,2348.37,10277.29,0,0,2025-01,Q1
+ORD10167,CUST1018,2025-01-23,East,Bhubaneswar,New,Electronics,2545.39,19.2,COD,Delivered,8.0,5.0,Youtube,2545.39,488.71,2056.68,0,0,2025-01,Q1
+ORD10126,CUST1101,2025-01-26,West,Mumbai,Returning,Home & Kitchen,8719.17,26.0,COD,Delivered,6.0,4.0,Youtube,8719.17,2266.98,6452.19,0,0,2025-01,Q1
+ORD10505,CUST1014,2025-01-26,North,Chandigarh,New,Fashion,588.44,13.5,COD,Delivered,8.0,3.0,Youtube,588.44,79.44,509.0,0,0,2025-01,Q1
+ORD10543,CUST1038,2025-01-26,North,Chandigarh,New,Grocery,1716.44,18.9,COD,Delivered,3.0,2.0,Instagram,1716.44,324.41,1392.03,0,0,2025-01,Q1
+ORD10061,CUST1108,2025-01-27,South,Chennai,New,Fashion,1123.08,14.1,Credit Card,Cancelled,,3.0,Youtube,1123.08,158.35,0.0,0,1,2025-01,Q1
+ORD10239,CUST1071,2025-01-27,South,Chennai,New,Electronics,9801.67,5.5,WALLET,Delivered,8.0,4.0,Referral,9801.67,539.09,9262.58,0,0,2025-01,Q1
+ORD10399,CUST1048,2025-01-28,East,Patna,New,Electronics,20331.41,19.9,WALLET,Delivered,9.0,3.0,Marketplace,20331.41,4045.95,16285.46,0,0,2025-01,Q1
+ORD10446,CUST1047,2025-01-28,East,Bhubaneswar,New,Sports,5537.04,7.5,COD,Delivered,8.0,3.0,Youtube,5537.04,415.28,5121.76,0,0,2025-01,Q1
+ORD10073,CUST1081,2025-01-29,West,Surat,New,Electronics,3315.95,6.1,NET BANKING,Delivered,7.0,3.0,Email,3315.95,202.27,3113.68,0,0,2025-01,Q1
+ORD10115,CUST1142,2025-01-29,North,Jaipur,Returning,Beauty,708.5,8.8,UPI,Cancelled,,3.0,Marketplace,708.5,62.35,0.0,0,1,2025-01,Q1
+ORD10327,CUST1067,2025-01-30,West,Pune,Loyal,Beauty,3618.28,3.2,WALLET,Delivered,8.0,3.0,Youtube,3618.28,115.78,3502.5,0,0,2025-01,Q1
+ORD10432,CUST1099,2025-01-30,South,Kochi,New,Sports,2702.55,9.4,WALLET,Delivered,4.0,3.0,Instagram,2702.55,254.04,2448.51,0,0,2025-01,Q1
+ORD10230,CUST1157,2025-01-31,East,Patna,New,Beauty,663.75,1.3,NET BANKING,Delivered,7.0,2.0,Referral,663.75,8.63,655.12,0,0,2025-01,Q1
+ORD10268,CUST1022,2025-02-01,East,Patna,New,Home & Kitchen,4844.59,12.3,WALLET,Delivered,8.0,3.0,Google Search,4844.59,595.88,4248.71,0,0,2025-02,Q1
+ORD10274,CUST1116,2025-02-01,South,Bengaluru,Loyal,Home & Kitchen,5865.64,11.6,Credit Card,Delivered,5.0,3.0,Marketplace,5865.64,680.41,5185.23,0,0,2025-02,Q1
+ORD10356,CUST1034,2025-02-02,West,Pune,Returning,Home & Kitchen,4699.23,3.1,Debit Card,Returned,,2.0,Google Search,4699.23,145.68,0.0,1,0,2025-02,Q1
+ORD10097,CUST1121,2025-02-04,South,Bengaluru,New,Electronics,10388.77,32.8,Credit Card,Delivered,7.0,4.0,Youtube,10388.77,3407.52,6981.25,0,0,2025-02,Q1
+ORD10545,CUST1149,2025-02-04,East,Kolkata,Returning,Fashion,563.86,6.6,NET BANKING,Delivered,8.0,4.0,Email,563.86,37.21,526.65,0,0,2025-02,Q1
+ORD10024,CUST1161,2025-02-05,South,Kochi,Returning,Beauty,2325.33,6.0,Credit Card,Returned,,2.0,Email,2325.33,139.52,0.0,1,0,2025-02,Q1
+ORD10262,CUST1173,2025-02-05,East,Kolkata,New,Grocery,570.46,29.3,COD,Cancelled,,4.0,Email,570.46,167.14,0.0,0,1,2025-02,Q1
+ORD10004,CUST1030,2025-02-06,North,Lucknow,Returning,Home & Kitchen,6039.13,9.4,UPI,Returned,,4.0,Youtube,6039.13,567.68,0.0,1,0,2025-02,Q1
+ORD10458,CUST1164,2025-02-06,South,Hyderabad,New,Grocery,941.86,14.6,Credit Card,Delivered,3.0,4.0,Marketplace,941.86,137.51,804.35,0,0,2025-02,Q1
+ORD10298,CUST1082,2025-02-08,East,Kolkata,Returning,Fashion,880.74,11.1,NET BANKING,Returned,,4.0,Instagram,880.74,97.76,0.0,1,0,2025-02,Q1
+ORD10069,CUST1135,2025-02-09,North,Lucknow,New,Electronics,21125.64,8.9,NET BANKING,Delivered,3.0,2.0,Google Search,21125.64,1880.18,19245.46,0,0,2025-02,Q1
+ORD10192,CUST1081,2025-02-09,West,Surat,New,Electronics,6398.91,14.3,Credit Card,Delivered,6.0,4.0,Email,6398.91,915.04,5483.87,0,0,2025-02,Q1
+ORD10412,CUST1068,2025-02-09,West,Surat,New,Home & Kitchen,5388.35,0.0,COD,Delivered,6.0,4.0,Google Search,5388.35,0.0,5388.35,0,0,2025-02,Q1
+ORD10027,CUST1063,2025-02-10,North,Delhi,Returning,Home & Kitchen,5352.8,8.3,NET BANKING,Delivered,8.0,3.0,Email,5352.8,444.28,4908.52,0,0,2025-02,Q1
+ORD10188,CUST1021,2025-02-11,North,Lucknow,New,Fashion,2266.73,4.6,UPI,Delivered,2.0,4.0,Google Search,2266.73,104.27,2162.46,0,0,2025-02,Q1
+ORD10614,CUST1078,2025-02-11,West,Ahmedabad,New,Fashion,3307.45,21.6,Debit Card,Delivered,9.0,2.0,Instagram,3307.45,714.41,2593.04,0,0,2025-02,Q1
+ORD10511,CUST1038,2025-02-13,North,Chandigarh,New,Fashion,4650.38,4.4,WALLET,Delivered,3.0,4.0,Instagram,4650.38,204.62,4445.76,0,0,2025-02,Q1
+ORD10110,CUST1126,2025-02-14,North,Chandigarh,New,Electronics,4813.17,1.4,WALLET,Delivered,7.0,3.0,Marketplace,4813.17,67.38,4745.79,0,0,2025-02,Q1
+ORD10198,CUST1028,2025-02-14,North,Chandigarh,New,Electronics,22733.72,6.2,COD,Delivered,4.0,4.0,Email,22733.72,1409.49,21324.23,0,0,2025-02,Q1
+ORD10391,CUST1019,2025-02-14,West,Mumbai,Returning,Beauty,629.51,6.7,UPI,Delivered,3.0,2.0,Google Search,629.51,42.18,587.33,0,0,2025-02,Q1
+ORD10517,CUST1098,2025-02-15,West,Mumbai,New,Home & Kitchen,6560.39,4.9,Credit Card,Delivered,4.0,3.0,Marketplace,6560.39,321.46,6238.93,0,0,2025-02,Q1
+ORD10033,CUST1025,2025-02-16,South,Chennai,Loyal,Grocery,1963.51,2.8,Debit Card,Delivered,6.0,3.0,Email,1963.51,54.98,1908.53,0,0,2025-02,Q1
+ORD10060,CUST1145,2025-02-16,North,Lucknow,Returning,Beauty,393.84,28.2,COD,Delivered,5.0,3.0,Email,393.84,111.06,282.78,0,0,2025-02,Q1
+ORD10074,CUST1019,2025-02-16,West,Mumbai,Returning,Fashion,2477.8,16.7,NET BANKING,Returned,,1.0,Google Search,2477.8,413.79,0.0,1,0,2025-02,Q1
+ORD10534,CUST1109,2025-02-16,North,Lucknow,New,Fashion,4626.55,17.9,Credit Card,Delivered,3.0,3.0,Instagram,4626.55,828.15,3798.4,0,0,2025-02,Q1
+ORD10421,CUST1122,2025-02-17,West,Ahmedabad,New,Grocery,1558.56,9.3,WALLET,Delivered,9.0,5.0,Referral,1558.56,144.95,1413.61,0,0,2025-02,Q1
+ORD10441,CUST1106,2025-02-17,North,Jaipur,New,Sports,3339.77,14.4,WALLET,Delivered,8.0,4.0,Marketplace,3339.77,480.93,2858.84,0,0,2025-02,Q1
+ORD10240,CUST1079,2025-02-18,North,Lucknow,Returning,Beauty,2313.65,3.8,Credit Card,Delivered,2.0,3.0,Instagram,2313.65,87.92,2225.73,0,0,2025-02,Q1
+ORD10477,CUST1064,2025-02-18,North,Jaipur,Returning,Fashion,4883.87,13.0,NET BANKING,Cancelled,,3.0,Marketplace,4883.87,634.9,0.0,0,1,2025-02,Q1
+ORD10330,CUST1092,2025-02-19,East,Bhubaneswar,New,Home & Kitchen,7700.52,12.0,COD,Returned,,2.0,Google Search,7700.52,924.06,0.0,1,0,2025-02,Q1
+ORD10025,CUST1162,2025-02-20,South,Kochi,Returning,Beauty,1003.66,18.4,COD,Delivered,3.0,4.0,Marketplace,1003.66,184.67,818.99,0,0,2025-02,Q1
+ORD10194,CUST1036,2025-02-20,West,Mumbai,New,Grocery,1768.88,11.3,Credit Card,Delivered,8.0,4.0,Referral,1768.88,199.88,1569.0,0,0,2025-02,Q1
+ORD10288,CUST1094,2025-02-21,West,Ahmedabad,Returning,Sports,2553.75,9.9,Debit Card,Cancelled,,4.0,Referral,2553.75,252.82,0.0,0,1,2025-02,Q1
+ORD10296,CUST1108,2025-02-21,South,Chennai,New,Sports,5364.04,0.0,NET BANKING,Delivered,9.0,3.0,Youtube,5364.04,0.0,5364.04,0,0,2025-02,Q1
+ORD10349,CUST1029,2025-02-21,West,Mumbai,Loyal,Grocery,1957.5,0.0,WALLET,Delivered,6.0,4.0,Youtube,1957.5,0.0,1957.5,0,0,2025-02,Q1
+ORD10448,CUST1179,2025-02-21,South,Kochi,New,Home & Kitchen,3250.47,15.4,Debit Card,Delivered,7.0,4.0,Email,3250.47,500.57,2749.9,0,0,2025-02,Q1
+ORD10103,CUST1133,2025-02-22,North,Delhi,Loyal,Fashion,939.58,6.6,Debit Card,Delivered,3.0,4.0,Instagram,939.58,62.01,877.57,0,0,2025-02,Q1
+ORD10218,CUST1002,2025-02-22,South,Bengaluru,New,Beauty,775.2,23.6,Debit Card,Delivered,4.0,4.0,Youtube,775.2,182.95,592.25,0,0,2025-02,Q1
+ORD10242,CUST1109,2025-02-22,North,Lucknow,New,Beauty,1536.56,11.8,Debit Card,Delivered,7.0,3.0,Instagram,1536.56,181.31,1355.25,0,0,2025-02,Q1
+ORD10411,CUST1093,2025-02-22,North,Chandigarh,Returning,Fashion,4621.35,14.2,WALLET,Delivered,6.0,4.0,Referral,4621.35,656.23,3965.12,0,0,2025-02,Q1
+ORD10495,CUST1028,2025-02-23,North,Chandigarh,New,Grocery,1503.92,10.9,Credit Card,Delivered,4.0,4.0,Email,1503.92,163.93,1339.99,0,0,2025-02,Q1
+ORD10437,CUST1117,2025-02-24,South,Hyderabad,Returning,Sports,3660.99,4.0,NET BANKING,Delivered,3.0,4.0,Marketplace,3660.99,146.44,3514.55,0,0,2025-02,Q1
+ORD10572,CUST1155,2025-02-24,South,Bengaluru,Returning,Home & Kitchen,4865.78,18.0,NET BANKING,Delivered,7.0,1.0,Referral,4865.78,875.84,3989.94,0,0,2025-02,Q1
+ORD10127,CUST1153,2025-02-25,West,Surat,Returning,Grocery,1686.51,0.0,Credit Card,Delivered,8.0,4.0,Marketplace,1686.51,0.0,1686.51,0,0,2025-02,Q1
+ORD10149,CUST1135,2025-02-27,North,Lucknow,New,Home & Kitchen,8482.91,13.9,Credit Card,Delivered,7.0,3.0,Google Search,8482.91,1179.12,7303.79,0,0,2025-02,Q1
+ORD10014,CUST1142,2025-02-28,North,Jaipur,Returning,Electronics,10857.39,11.8,UPI,Delivered,9.0,3.0,Marketplace,10857.39,1281.17,9576.22,0,0,2025-02,Q1
+ORD10153,CUST1150,2025-03-02,West,Surat,New,Beauty,231.02,11.5,Debit Card,Delivered,9.0,4.0,Marketplace,231.02,26.57,204.45,0,0,2025-03,Q1
+ORD10154,CUST1041,2025-03-02,South,Kochi,Returning,Fashion,2710.59,13.0,Debit Card,Delivered,6.0,3.0,Youtube,2710.59,352.38,2358.21,0,0,2025-03,Q1
+ORD10163,CUST1097,2025-03-02,West,Surat,New,Electronics,23204.01,14.4,NET BANKING,Delivered,4.0,5.0,Referral,23204.01,3341.38,19862.63,0,0,2025-03,Q1
+ORD10176,CUST1054,2025-03-02,North,Delhi,New,Grocery,931.47,5.8,Credit Card,Delivered,9.0,4.0,Instagram,931.47,54.03,877.44,0,0,2025-03,Q1
+ORD10524,CUST1038,2025-03-02,North,Chandigarh,New,Beauty,1780.56,19.0,Debit Card,Delivered,4.0,3.0,Instagram,1780.56,338.31,1442.25,0,0,2025-03,Q1
+ORD10271,CUST1031,2025-03-03,West,Surat,New,Home & Kitchen,8701.93,4.4,Credit Card,Delivered,3.0,4.0,Google Search,8701.93,382.88,8319.05,0,0,2025-03,Q1
+ORD10480,CUST1061,2025-03-03,North,Delhi,Returning,Beauty,1107.64,18.5,Credit Card,Delivered,8.0,3.0,Instagram,1107.64,204.91,902.73,0,0,2025-03,Q1
+ORD10089,CUST1014,2025-03-05,North,Chandigarh,New,Beauty,2646.53,20.2,UPI,Delivered,6.0,4.0,Youtube,2646.53,534.6,2111.93,0,0,2025-03,Q1
+ORD10286,CUST1060,2025-03-08,South,Bengaluru,New,Home & Kitchen,766.4,10.7,WALLET,Delivered,7.0,4.0,Email,766.4,82.0,684.4,0,0,2025-03,Q1
+ORD10489,CUST1105,2025-03-08,South,Hyderabad,Returning,Beauty,508.3,12.7,UPI,Delivered,4.0,3.0,Marketplace,508.3,64.55,443.75,0,0,2025-03,Q1
+ORD10548,CUST1074,2025-03-08,North,Lucknow,Returning,Fashion,4298.87,6.3,NET BANKING,Delivered,9.0,4.0,Youtube,4298.87,270.83,4028.04,0,0,2025-03,Q1
+ORD10238,CUST1041,2025-03-09,South,Kochi,Returning,Fashion,402.11,14.5,Credit Card,Delivered,6.0,3.0,Youtube,402.11,58.31,343.8,0,0,2025-03,Q1
+ORD10522,CUST1062,2025-03-09,East,Bhubaneswar,New,Home & Kitchen,4181.31,17.1,WALLET,Delivered,5.0,4.0,Instagram,4181.31,715.0,3466.31,0,0,2025-03,Q1
+ORD10539,CUST1014,2025-03-09,North,Chandigarh,New,Fashion,1822.78,15.0,UPI,Delivered,5.0,4.0,Youtube,1822.78,273.42,1549.36,0,0,2025-03,Q1
+ORD10403,CUST1081,2025-03-10,West,Surat,New,Electronics,6717.87,18.2,COD,Delivered,7.0,4.0,Email,6717.87,1222.65,5495.22,0,0,2025-03,Q1
+ORD10016,CUST1117,2025-03-11,South,Hyderabad,Returning,Home & Kitchen,3821.12,9.0,UPI,Returned,,2.0,Marketplace,3821.12,343.9,0.0,1,0,2025-03,Q1
+ORD10472,CUST1073,2025-03-11,South,Hyderabad,New,Beauty,1688.44,12.1,UPI,Delivered,6.0,3.0,Email,1688.44,204.3,1484.14,0,0,2025-03,Q1
+ORD10137,CUST1129,2025-03-12,East,Bhubaneswar,New,Grocery,2312.22,24.2,NET BANKING,Delivered,5.0,3.0,Marketplace,2312.22,559.56,1752.66,0,0,2025-03,Q1
+ORD10334,CUST1031,2025-03-12,West,Surat,New,Grocery,1045.92,9.2,Debit Card,Delivered,5.0,5.0,Google Search,1045.92,96.22,949.7,0,0,2025-03,Q1
+ORD10092,CUST1167,2025-03-13,North,Lucknow,Returning,Fashion,1070.83,5.7,WALLET,Returned,,1.0,Instagram,1070.83,61.04,0.0,1,0,2025-03,Q1
+ORD10123,CUST1144,2025-03-14,North,Jaipur,Returning,Electronics,7166.58,6.0,UPI,Delivered,3.0,4.0,Referral,7166.58,429.99,6736.59,0,0,2025-03,Q1
+ORD10266,CUST1169,2025-03-14,West,Pune,Loyal,Fashion,4465.29,4.0,UPI,Delivered,6.0,4.0,Referral,4465.29,178.61,4286.68,0,0,2025-03,Q1
+ORD10287,CUST1046,2025-03-14,North,Lucknow,New,Sports,5142.56,7.4,NET BANKING,Delivered,3.0,4.0,Youtube,5142.56,380.55,4762.01,0,0,2025-03,Q1
+ORD10619,CUST1138,2025-03-14,North,Delhi,Returning,Electronics,14661.47,6.8,COD,Returned,,2.0,Referral,14661.47,996.98,0.0,1,0,2025-03,Q1
+ORD10201,CUST1044,2025-03-16,South,Bengaluru,Returning,Beauty,673.6,6.8,Credit Card,Delivered,3.0,2.0,Instagram,673.6,45.8,627.8,0,0,2025-03,Q1
+ORD10475,CUST1088,2025-03-16,South,Chennai,Loyal,Fashion,4914.73,10.3,Debit Card,Delivered,2.0,4.0,Marketplace,4914.73,506.22,4408.51,0,0,2025-03,Q1
+ORD10538,CUST1141,2025-03-16,South,Kochi,New,Fashion,3933.0,2.9,WALLET,Delivered,4.0,2.0,Youtube,3933.0,114.06,3818.94,0,0,2025-03,Q1
+ORD10070,CUST1131,2025-03-17,East,Patna,New,Electronics,19032.27,12.5,Credit Card,Cancelled,,4.0,Youtube,19032.27,2379.03,0.0,0,1,2025-03,Q1
+ORD10135,CUST1014,2025-03-17,North,Chandigarh,New,Home & Kitchen,2031.3,30.0,UPI,Delivered,5.0,4.0,Youtube,2031.3,609.39,1421.91,0,0,2025-03,Q1
+ORD10272,CUST1176,2025-03-17,North,Chandigarh,Returning,Fashion,3640.64,16.3,WALLET,Delivered,3.0,2.0,Marketplace,3640.64,593.42,3047.22,0,0,2025-03,Q1
+ORD10309,CUST1033,2025-03-17,South,Bengaluru,New,Electronics,3539.78,16.9,Debit Card,Delivered,6.0,4.0,Youtube,3539.78,598.22,2941.56,0,0,2025-03,Q1
+ORD10506,CUST1153,2025-03-17,West,Surat,Returning,Home & Kitchen,1355.7,16.9,Debit Card,Delivered,4.0,3.0,Marketplace,1355.7,229.11,1126.59,0,0,2025-03,Q1
+ORD10578,CUST1056,2025-03-17,East,Bhubaneswar,New,Grocery,2234.06,21.0,WALLET,Returned,,3.0,Marketplace,2234.06,469.15,0.0,1,0,2025-03,Q1
+ORD10079,CUST1025,2025-03-18,South,Chennai,Loyal,Home & Kitchen,4473.06,13.5,Debit Card,Cancelled,,3.0,Email,4473.06,603.86,0.0,0,1,2025-03,Q1
+ORD10420,CUST1097,2025-03-18,West,Surat,New,Fashion,898.42,9.2,Credit Card,Delivered,3.0,4.0,Referral,898.42,82.65,815.77,0,0,2025-03,Q1
+ORD10451,CUST1070,2025-03-18,East,Kolkata,Returning,Grocery,1454.05,8.3,COD,Returned,,2.0,Instagram,1454.05,120.69,0.0,1,0,2025-03,Q1
+ORD10244,CUST1136,2025-03-19,East,Patna,New,Home & Kitchen,5725.68,9.9,NET BANKING,Delivered,8.0,4.0,Referral,5725.68,566.84,5158.84,0,0,2025-03,Q1
+ORD10054,CUST1087,2025-03-20,East,Bhubaneswar,Loyal,Grocery,1392.72,6.6,UPI,Delivered,9.0,3.0,Google Search,1392.72,91.92,1300.8,0,0,2025-03,Q1
+ORD10301,CUST1077,2025-03-20,West,Ahmedabad,Returning,Electronics,2901.91,12.6,Debit Card,Delivered,2.0,4.0,Google Search,2901.91,365.64,2536.27,0,0,2025-03,Q1
+ORD10488,CUST1138,2025-03-20,North,Delhi,Returning,Grocery,595.19,3.9,Debit Card,Delivered,6.0,4.0,Referral,595.19,23.21,571.98,0,0,2025-03,Q1
+ORD10559,CUST1029,2025-03-20,West,Mumbai,Loyal,Fashion,656.97,5.8,Credit Card,Returned,,1.0,Youtube,656.97,38.1,0.0,1,0,2025-03,Q1
+ORD10583,CUST1045,2025-03-20,North,Delhi,New,Home & Kitchen,2180.11,21.2,Debit Card,Returned,,3.0,Referral,2180.11,462.18,0.0,1,0,2025-03,Q1
+ORD10596,CUST1047,2025-03-20,East,Bhubaneswar,New,Grocery,2174.73,3.6,COD,Delivered,9.0,2.0,Youtube,2174.73,78.29,2096.44,0,0,2025-03,Q1
+ORD10022,CUST1113,2025-03-21,East,Bhubaneswar,New,Electronics,22011.81,12.2,COD,Delivered,3.0,4.0,Google Search,22011.81,2685.44,19326.37,0,0,2025-03,Q1
+ORD10041,CUST1117,2025-03-21,South,Hyderabad,Returning,Fashion,4766.15,10.9,WALLET,Delivered,8.0,4.0,Marketplace,4766.15,519.51,4246.64,0,0,2025-03,Q1
+ORD10382,CUST1143,2025-03-21,West,Pune,Returning,Fashion,1139.27,13.9,Credit Card,Delivered,2.0,2.0,Email,1139.27,158.36,980.91,0,0,2025-03,Q1
+ORD10481,CUST1003,2025-03-21,North,Delhi,Returning,Sports,3694.92,11.9,UPI,Delivered,7.0,3.0,Instagram,3694.92,439.7,3255.22,0,0,2025-03,Q1
+ORD10258,CUST1117,2025-03-22,South,Hyderabad,Returning,Home & Kitchen,1064.69,5.0,Debit Card,Returned,,3.0,Marketplace,1064.69,53.23,0.0,1,0,2025-03,Q1
+ORD10429,CUST1036,2025-03-24,West,Mumbai,New,Grocery,1698.31,32.2,Credit Card,Delivered,3.0,3.0,Referral,1698.31,546.86,1151.45,0,0,2025-03,Q1
+ORD10255,CUST1015,2025-03-25,West,Ahmedabad,New,Fashion,3810.79,4.0,Debit Card,Delivered,9.0,5.0,Google Search,3810.79,152.43,3658.36,0,0,2025-03,Q1
+ORD10320,CUST1126,2025-03-25,North,Chandigarh,New,Home & Kitchen,2090.7,3.8,WALLET,Delivered,6.0,5.0,Marketplace,2090.7,79.45,2011.25,0,0,2025-03,Q1
+ORD10536,CUST1052,2025-03-25,South,Kochi,New,Grocery,360.92,14.9,UPI,Delivered,3.0,4.0,Google Search,360.92,53.78,307.14,0,0,2025-03,Q1
+ORD10215,CUST1018,2025-03-26,East,Bhubaneswar,New,Fashion,4125.86,10.3,NET BANKING,Delivered,5.0,4.0,Youtube,4125.86,424.96,3700.9,0,0,2025-03,Q1
+ORD10556,CUST1017,2025-03-26,South,Chennai,New,Sports,2041.53,14.4,NET BANKING,Cancelled,,4.0,Google Search,2041.53,293.98,0.0,0,1,2025-03,Q1
+ORD10308,CUST1133,2025-03-27,North,Delhi,Loyal,Grocery,2185.34,8.9,Credit Card,Delivered,5.0,3.0,Instagram,2185.34,194.5,1990.84,0,0,2025-03,Q1
+ORD10389,CUST1131,2025-03-27,East,Patna,New,Fashion,600.72,17.9,WALLET,Delivered,2.0,3.0,Youtube,600.72,107.53,493.19,0,0,2025-03,Q1
+ORD10336,CUST1125,2025-03-28,East,Patna,New,Fashion,4937.55,0.5,COD,Delivered,4.0,3.0,Marketplace,4937.55,24.69,4912.86,0,0,2025-03,Q1
+ORD10302,CUST1001,2025-03-29,North,Lucknow,New,Fashion,1753.93,0.7,WALLET,Returned,,3.0,Google Search,1753.93,12.28,0.0,1,0,2025-03,Q1
+ORD10463,CUST1064,2025-03-29,North,Jaipur,Returning,Beauty,1439.85,8.5,UPI,Delivered,2.0,4.0,Marketplace,1439.85,122.39,1317.46,0,0,2025-03,Q1
+ORD10571,CUST1117,2025-03-29,South,Hyderabad,Returning,Home & Kitchen,1148.07,17.4,Debit Card,Delivered,6.0,4.0,Marketplace,1148.07,199.76,948.31,0,0,2025-03,Q1
+ORD10283,CUST1148,2025-03-30,North,Delhi,Returning,Grocery,2022.87,3.1,Credit Card,Delivered,4.0,4.0,Referral,2022.87,62.71,1960.16,0,0,2025-03,Q1
+ORD10273,CUST1064,2025-03-31,North,Lucknow,Returning,Sports,2678.34,14.8,COD,Delivered,2.0,3.0,Marketplace,2678.34,396.39,2281.95,0,0,2025-03,Q1
+ORD10494,CUST1060,2025-04-02,South,Bengaluru,New,Home & Kitchen,2190.47,12.1,WALLET,Delivered,8.0,4.0,Email,2190.47,265.05,1925.42,0,0,2025-04,Q2
+ORD10535,CUST1150,2025-04-02,West,Surat,New,Sports,4327.63,9.5,NET BANKING,Delivered,9.0,2.0,Marketplace,4327.63,411.12,3916.51,0,0,2025-04,Q2
+ORD10206,CUST1097,2025-04-03,West,Surat,New,Fashion,4013.99,7.6,WALLET,Delivered,2.0,3.0,Referral,4013.99,305.06,3708.93,0,0,2025-04,Q2
+ORD10335,CUST1105,2025-04-03,South,Hyderabad,Returning,Sports,5409.65,9.2,UPI,Cancelled,,4.0,Marketplace,5409.65,497.69,0.0,0,1,2025-04,Q2
+ORD10570,CUST1060,2025-04-04,South,Bengaluru,New,Sports,1289.47,14.2,Debit Card,Delivered,7.0,2.0,Email,1289.47,183.1,1106.37,0,0,2025-04,Q2
+ORD10182,CUST1044,2025-04-05,South,Bengaluru,Returning,Beauty,1185.09,7.5,NET BANKING,Delivered,2.0,3.0,Instagram,1185.09,88.88,1096.21,0,0,2025-04,Q2
+ORD10108,CUST1036,2025-04-06,West,Mumbai,New,Home & Kitchen,3942.49,15.7,NET BANKING,Delivered,9.0,4.0,Referral,3942.49,618.97,3323.52,0,0,2025-04,Q2
+ORD10019,CUST1086,2025-04-07,South,Bengaluru,Returning,Home & Kitchen,5163.81,2.5,NET BANKING,Delivered,5.0,4.0,Referral,5163.81,129.1,5034.71,0,0,2025-04,Q2
+ORD10139,CUST1140,2025-04-09,South,Bengaluru,New,Fashion,3950.15,19.4,Debit Card,Delivered,5.0,3.0,Email,3950.15,766.33,3183.82,0,0,2025-04,Q2
+ORD10616,CUST1177,2025-04-09,North,Delhi,Returning,Fashion,789.37,4.1,WALLET,Delivered,2.0,3.0,Google Search,789.37,32.36,757.01,0,0,2025-04,Q2
+ORD10128,CUST1068,2025-04-10,West,Surat,New,Beauty,2337.8,7.0,NET BANKING,Delivered,7.0,4.0,Google Search,2337.8,163.65,2174.15,0,0,2025-04,Q2
+ORD10380,CUST1163,2025-04-10,North,Jaipur,New,Beauty,2012.37,8.6,COD,Delivered,6.0,3.0,Marketplace,2012.37,173.06,1839.31,0,0,2025-04,Q2
+ORD10088,CUST1113,2025-04-13,East,Bhubaneswar,New,Home & Kitchen,2965.88,12.1,Debit Card,Delivered,4.0,3.0,Google Search,2965.88,358.87,2607.01,0,0,2025-04,Q2
+ORD10608,CUST1016,2025-04-13,West,Mumbai,Returning,Electronics,19844.18,16.3,Credit Card,Delivered,8.0,4.0,Email,19844.18,3234.6,16609.58,0,0,2025-04,Q2
+ORD10379,CUST1100,2025-04-14,South,Bengaluru,New,Fashion,4024.31,13.0,Credit Card,Delivered,9.0,4.0,Youtube,4024.31,523.16,3501.15,0,0,2025-04,Q2
+ORD10121,CUST1117,2025-04-15,South,Hyderabad,Returning,Electronics,3130.07,18.6,NET BANKING,Delivered,7.0,4.0,Marketplace,3130.07,582.19,2547.88,0,0,2025-04,Q2
+ORD10173,CUST1015,2025-04-15,West,Ahmedabad,New,Home & Kitchen,8728.4,2.8,WALLET,Delivered,7.0,5.0,Google Search,8728.4,244.4,8484.0,0,0,2025-04,Q2
+ORD10529,CUST1070,2025-04-15,East,Kolkata,Returning,Sports,1723.05,8.8,Credit Card,Delivered,3.0,4.0,Instagram,1723.05,151.63,1571.42,0,0,2025-04,Q2
+ORD10158,CUST1138,2025-04-16,North,Delhi,Returning,Electronics,9084.21,17.3,UPI,Delivered,9.0,4.0,Referral,9084.21,1571.57,7512.64,0,0,2025-04,Q2
+ORD10390,CUST1017,2025-04-16,South,Chennai,New,Electronics,15775.22,13.0,WALLET,Delivered,8.0,3.0,Google Search,15775.22,2050.78,13724.44,0,0,2025-04,Q2
+ORD10001,CUST1114,2025-04-17,North,Delhi,Loyal,Fashion,3749.85,12.5,WALLET,Cancelled,,3.0,Marketplace,3749.85,468.73,0.0,0,1,2025-04,Q2
+ORD10555,CUST1015,2025-04-17,West,Ahmedabad,New,Grocery,852.46,15.8,Debit Card,Delivered,7.0,4.0,Google Search,852.46,134.69,717.77,0,0,2025-04,Q2
+ORD10229,CUST1090,2025-04-18,South,Bengaluru,New,Grocery,353.41,14.0,WALLET,Delivered,7.0,5.0,Marketplace,353.41,49.48,303.93,0,0,2025-04,Q2
+ORD10321,CUST1177,2025-04-20,North,Delhi,Returning,Electronics,2409.4,11.9,WALLET,Delivered,5.0,4.0,Google Search,2409.4,286.72,2122.68,0,0,2025-04,Q2
+ORD10497,CUST1106,2025-04-20,North,Jaipur,New,Grocery,1160.88,12.3,NET BANKING,Delivered,8.0,4.0,Marketplace,1160.88,142.79,1018.09,0,0,2025-04,Q2
+ORD10250,CUST1175,2025-04-21,South,Hyderabad,Loyal,Electronics,16507.59,10.1,UPI,Returned,,5.0,Marketplace,16507.59,1667.27,0.0,1,0,2025-04,Q2
+ORD10493,CUST1015,2025-04-21,West,Ahmedabad,New,Grocery,773.67,0.3,UPI,Delivered,3.0,3.0,Google Search,773.67,2.32,771.35,0,0,2025-04,Q2
+ORD10042,CUST1026,2025-04-22,East,Kolkata,New,Grocery,1595.78,11.0,COD,Delivered,9.0,4.0,Instagram,1595.78,175.54,1420.24,0,0,2025-04,Q2
+ORD10395,CUST1023,2025-04-23,West,Ahmedabad,New,Fashion,4661.78,15.9,WALLET,Delivered,4.0,4.0,Youtube,4661.78,741.22,3920.56,0,0,2025-04,Q2
+ORD10329,CUST1100,2025-04-24,South,Bengaluru,New,Beauty,1831.47,0.0,WALLET,Delivered,9.0,5.0,Youtube,1831.47,0.0,1831.47,0,0,2025-04,Q2
+ORD10360,CUST1043,2025-04-25,South,Hyderabad,New,Electronics,12714.58,14.9,NET BANKING,Cancelled,,4.0,Instagram,12714.58,1894.47,0.0,0,1,2025-04,Q2
+ORD10612,CUST1126,2025-04-26,North,Chandigarh,New,Home & Kitchen,3991.87,4.8,COD,Delivered,2.0,3.0,Marketplace,3991.87,191.61,3800.26,0,0,2025-04,Q2
+ORD10053,CUST1167,2025-04-27,North,Lucknow,Returning,Grocery,1444.64,9.4,COD,Returned,,1.0,Instagram,1444.64,135.8,0.0,1,0,2025-04,Q2
+ORD10168,CUST1060,2025-04-30,South,Bengaluru,New,Home & Kitchen,6935.84,13.3,NET BANKING,Delivered,7.0,4.0,Email,6935.84,922.47,6013.37,0,0,2025-04,Q2
+ORD10460,CUST1151,2025-05-01,North,Lucknow,New,Home & Kitchen,4381.42,7.6,WALLET,Returned,,2.0,Youtube,4381.42,332.99,0.0,1,0,2025-05,Q2
+ORD10143,CUST1138,2025-05-03,North,Delhi,Returning,Fashion,2984.28,1.0,UPI,Delivered,5.0,3.0,Referral,2984.28,29.84,2954.44,0,0,2025-05,Q2
+ORD10221,CUST1077,2025-05-03,West,Ahmedabad,Returning,Sports,3744.93,11.5,UPI,Delivered,6.0,5.0,Google Search,3744.93,430.67,3314.26,0,0,2025-05,Q2
+ORD10573,CUST1167,2025-05-03,North,Lucknow,Returning,Electronics,8507.02,25.6,NET BANKING,Delivered,5.0,3.0,Instagram,8507.02,2177.8,6329.22,0,0,2025-05,Q2
+ORD10541,CUST1056,2025-05-06,East,Bhubaneswar,New,Home & Kitchen,4594.98,20.5,NET BANKING,Delivered,6.0,4.0,Marketplace,4594.98,941.97,3653.01,0,0,2025-05,Q2
+ORD10210,CUST1180,2025-05-08,South,Kochi,Returning,Grocery,1410.73,20.5,Credit Card,Delivered,7.0,4.0,Marketplace,1410.73,289.2,1121.53,0,0,2025-05,Q2
+ORD10232,CUST1106,2025-05-08,North,Jaipur,New,Sports,5957.67,13.1,WALLET,Delivered,4.0,2.0,Marketplace,5957.67,780.45,5177.22,0,0,2025-05,Q2
+ORD10010,CUST1085,2025-05-10,West,Mumbai,Loyal,Fashion,3389.6,11.0,UPI,Delivered,7.0,3.0,Referral,3389.6,372.86,3016.74,0,0,2025-05,Q2
+ORD10064,CUST1057,2025-05-11,North,Delhi,New,Fashion,3155.89,16.5,Debit Card,Delivered,6.0,3.0,Marketplace,3155.89,520.72,2635.17,0,0,2025-05,Q2
+ORD10424,CUST1151,2025-05-11,North,Lucknow,New,Grocery,2282.47,15.0,Credit Card,Delivered,9.0,4.0,Youtube,2282.47,342.37,1940.1,0,0,2025-05,Q2
+ORD10514,CUST1037,2025-05-11,West,Pune,New,Beauty,2070.13,10.4,Credit Card,Returned,,2.0,Email,2070.13,215.29,0.0,1,0,2025-05,Q2
+ORD10275,CUST1051,2025-05-13,North,Lucknow,New,Grocery,1023.76,0.0,UPI,Delivered,3.0,2.0,Instagram,1023.76,0.0,1023.76,0,0,2025-05,Q2
+ORD10328,CUST1082,2025-05-13,East,Kolkata,Returning,Beauty,2218.59,11.4,COD,Delivered,8.0,4.0,Instagram,2218.59,252.92,1965.67,0,0,2025-05,Q2
+ORD10304,CUST1140,2025-05-15,South,Bengaluru,New,Fashion,2105.69,16.9,Debit Card,Delivered,5.0,5.0,Email,2105.69,355.86,1749.83,0,0,2025-05,Q2
+ORD10470,CUST1064,2025-05-15,North,Jaipur,Returning,Electronics,18164.02,8.2,COD,Delivered,3.0,4.0,Marketplace,18164.02,1489.45,16674.57,0,0,2025-05,Q2
+ORD10303,CUST1075,2025-05-16,North,Jaipur,Loyal,Sports,3503.63,12.2,WALLET,Delivered,3.0,3.0,Referral,3503.63,427.44,3076.19,0,0,2025-05,Q2
+ORD10012,CUST1049,2025-05-17,South,Kochi,New,Home & Kitchen,5829.12,10.6,Debit Card,Delivered,4.0,4.0,Referral,5829.12,617.89,5211.23,0,0,2025-05,Q2
+ORD10152,CUST1036,2025-05-17,West,Mumbai,New,Home & Kitchen,8459.93,25.9,Debit Card,Delivered,7.0,2.0,Referral,8459.93,2191.12,6268.81,0,0,2025-05,Q2
+ORD10174,CUST1021,2025-05-18,North,Lucknow,New,Sports,5158.23,16.9,WALLET,Delivered,8.0,4.0,Google Search,5158.23,871.74,4286.49,0,0,2025-05,Q2
+ORD10233,CUST1083,2025-05-18,South,Hyderabad,New,Grocery,1938.46,12.2,COD,Delivered,8.0,3.0,Email,1938.46,236.49,1701.97,0,0,2025-05,Q2
+ORD10256,CUST1134,2025-05-18,East,Patna,New,Home & Kitchen,7508.06,18.3,UPI,Delivered,3.0,4.0,Google Search,7508.06,1373.97,6134.09,0,0,2025-05,Q2
+ORD10034,CUST1107,2025-05-20,West,Surat,New,Electronics,4733.95,19.0,Credit Card,Cancelled,,4.0,Youtube,4733.95,899.45,0.0,0,1,2025-05,Q2
+ORD10101,CUST1065,2025-05-20,North,Jaipur,Loyal,Electronics,18933.28,13.2,Debit Card,Delivered,3.0,4.0,Email,18933.28,2499.19,16434.09,0,0,2025-05,Q2
+ORD10445,CUST1124,2025-05-21,South,Bengaluru,Returning,Fashion,1849.92,19.3,COD,Returned,,3.0,Marketplace,1849.92,357.03,0.0,1,0,2025-05,Q2
+ORD10594,CUST1022,2025-05-21,East,Patna,New,Electronics,3506.34,11.8,UPI,Delivered,6.0,4.0,Google Search,3506.34,413.75,3092.59,0,0,2025-05,Q2
+ORD10046,CUST1056,2025-05-22,East,Bhubaneswar,New,Grocery,696.55,9.0,Credit Card,Delivered,4.0,4.0,Marketplace,696.55,62.69,633.86,0,0,2025-05,Q2
+ORD10326,CUST1153,2025-05-22,West,Surat,Returning,Home & Kitchen,3106.2,22.2,Debit Card,Delivered,7.0,3.0,Marketplace,3106.2,689.58,2416.62,0,0,2025-05,Q2
+ORD10606,CUST1179,2025-05-22,South,Kochi,New,Electronics,8339.42,24.1,WALLET,Delivered,8.0,4.0,Email,8339.42,2009.8,6329.62,0,0,2025-05,Q2
+ORD10008,CUST1069,2025-05-23,West,Mumbai,New,Home & Kitchen,7009.12,0.0,NET BANKING,Delivered,4.0,2.0,Instagram,7009.12,0.0,7009.12,0,0,2025-05,Q2
+ORD10281,CUST1129,2025-05-24,East,Bhubaneswar,New,Fashion,1643.0,8.4,COD,Delivered,2.0,4.0,Marketplace,1643.0,138.01,1504.99,0,0,2025-05,Q2
+ORD10404,CUST1119,2025-05-24,East,Bhubaneswar,New,Fashion,3962.93,17.3,NET BANKING,Delivered,4.0,2.0,Youtube,3962.93,685.59,3277.34,0,0,2025-05,Q2
+ORD10346,CUST1156,2025-05-25,East,Patna,New,Beauty,1371.71,13.2,UPI,Delivered,3.0,3.0,Email,1371.71,181.07,1190.64,0,0,2025-05,Q2
+ORD10551,CUST1012,2025-05-25,South,Bengaluru,Returning,Fashion,2976.91,0.0,UPI,Delivered,6.0,5.0,Youtube,2976.91,0.0,2976.91,0,0,2025-05,Q2
+ORD10581,CUST1141,2025-05-25,South,Kochi,New,Sports,503.64,14.1,UPI,Cancelled,,4.0,Youtube,503.64,71.01,0.0,0,1,2025-05,Q2
+ORD10116,CUST1133,2025-05-26,North,Delhi,Loyal,Electronics,6440.99,14.5,Debit Card,Delivered,3.0,3.0,Instagram,6440.99,933.94,5507.05,0,0,2025-05,Q2
+ORD10498,CUST1066,2025-05-26,North,Chandigarh,Returning,Fashion,2480.06,13.4,NET BANKING,Delivered,2.0,4.0,Youtube,2480.06,332.33,2147.73,0,0,2025-05,Q2
+ORD10031,CUST1169,2025-05-27,West,Pune,Loyal,Fashion,574.22,12.0,Credit Card,Returned,,3.0,Referral,574.22,68.91,0.0,1,0,2025-05,Q2
+ORD10533,CUST1162,2025-05-27,South,Kochi,Returning,Sports,1543.18,11.3,Credit Card,Delivered,9.0,4.0,Marketplace,1543.18,174.38,1368.8,0,0,2025-05,Q2
+ORD10056,CUST1032,2025-05-28,East,Guwahati,New,Fashion,4417.59,17.0,NET BANKING,Returned,,4.0,Email,4417.59,750.99,0.0,1,0,2025-05,Q2
+ORD10350,CUST1060,2025-05-29,South,Bengaluru,New,Fashion,4894.54,21.0,Debit Card,Returned,,1.0,Email,4894.54,1027.85,0.0,1,0,2025-05,Q2
+ORD10549,CUST1162,2025-05-29,South,Kochi,Returning,Home & Kitchen,7386.04,19.2,Credit Card,Returned,,3.0,Marketplace,7386.04,1418.12,0.0,1,0,2025-05,Q2
+ORD10095,CUST1029,2025-05-30,West,Mumbai,Loyal,Grocery,1633.34,14.7,UPI,Delivered,8.0,4.0,Youtube,1633.34,240.1,1393.24,0,0,2025-05,Q2
+ORD10263,CUST1073,2025-05-30,South,Hyderabad,New,Grocery,879.14,1.2,WALLET,Delivered,6.0,4.0,Email,879.14,10.55,868.59,0,0,2025-05,Q2
+ORD10371,CUST1099,2025-05-31,South,Kochi,New,Fashion,3200.37,14.7,Credit Card,Delivered,9.0,4.0,Instagram,3200.37,470.45,2729.92,0,0,2025-05,Q2
+ORD10580,CUST1089,2025-05-31,North,Lucknow,New,Sports,3704.0,32.0,Debit Card,Delivered,2.0,4.0,Marketplace,3704.0,1185.28,2518.72,0,0,2025-05,Q2
+ORD10591,CUST1117,2025-05-31,South,Hyderabad,Returning,Home & Kitchen,4540.55,19.3,Credit Card,Delivered,6.0,3.0,Marketplace,4540.55,876.33,3664.22,0,0,2025-05,Q2
+ORD10030,CUST1065,2025-06-01,North,Jaipur,Loyal,Fashion,2414.55,4.7,UPI,Delivered,6.0,3.0,Email,2414.55,113.48,2301.07,0,0,2025-06,Q2
+ORD10150,CUST1118,2025-06-01,East,Patna,Returning,Beauty,2211.07,11.8,Credit Card,Delivered,5.0,4.0,Google Search,2211.07,260.91,1950.16,0,0,2025-06,Q2
+ORD10347,CUST1128,2025-06-01,North,Lucknow,Loyal,Electronics,7267.79,5.1,UPI,Delivered,4.0,4.0,Marketplace,7267.79,370.66,6897.13,0,0,2025-06,Q2
+ORD10396,CUST1101,2025-06-02,West,Mumbai,Returning,Grocery,2145.25,5.0,UPI,Delivered,7.0,4.0,Youtube,2145.25,107.26,2037.99,0,0,2025-06,Q2
+ORD10315,CUST1078,2025-06-03,West,Ahmedabad,New,Fashion,4276.09,16.9,WALLET,Cancelled,,3.0,Instagram,4276.09,722.66,0.0,0,1,2025-06,Q2
+ORD10579,CUST1039,2025-06-03,South,Kochi,New,Fashion,1739.91,14.0,COD,Delivered,6.0,4.0,Email,1739.91,243.59,1496.32,0,0,2025-06,Q2
+ORD10519,CUST1101,2025-06-04,West,Mumbai,Returning,Beauty,250.44,7.0,NET BANKING,Delivered,5.0,4.0,Youtube,250.44,17.53,232.91,0,0,2025-06,Q2
+ORD10558,CUST1023,2025-06-04,West,Ahmedabad,New,Home & Kitchen,2595.19,20.0,Credit Card,Cancelled,,3.0,Youtube,2595.19,519.04,0.0,0,1,2025-06,Q2
+ORD10518,CUST1129,2025-06-06,East,Bhubaneswar,New,Sports,3582.78,27.8,COD,Delivered,7.0,4.0,Marketplace,3582.78,996.01,2586.77,0,0,2025-06,Q2
+ORD10576,CUST1152,2025-06-07,East,Patna,Returning,Home & Kitchen,3332.18,6.6,UPI,Delivered,8.0,5.0,Google Search,3332.18,219.92,3112.26,0,0,2025-06,Q2
+ORD10252,CUST1103,2025-06-08,East,Bhubaneswar,Returning,Electronics,13711.74,4.3,NET BANKING,Delivered,3.0,2.0,Google Search,13711.74,589.6,13122.14,0,0,2025-06,Q2
+ORD10569,CUST1034,2025-06-08,West,Pune,Returning,Electronics,19612.18,16.1,COD,Delivered,9.0,4.0,Google Search,19612.18,3157.56,16454.62,0,0,2025-06,Q2
+ORD10562,CUST1086,2025-06-09,South,Bengaluru,Returning,Home & Kitchen,986.57,8.6,NET BANKING,Delivered,2.0,3.0,Referral,986.57,84.85,901.72,0,0,2025-06,Q2
+ORD10565,CUST1082,2025-06-09,East,Kolkata,Returning,Fashion,4738.08,12.7,NET BANKING,Delivered,7.0,3.0,Instagram,4738.08,601.74,4136.34,0,0,2025-06,Q2
+ORD10565,CUST1082,2025-06-09,East,Patna,Returning,Fashion,4738.08,12.7,NET BANKING,Delivered,7.0,3.0,Instagram,4738.08,601.74,4136.34,0,0,2025-06,Q2
+ORD10219,CUST1084,2025-06-10,South,Bengaluru,New,Electronics,4329.8,6.8,NET BANKING,Delivered,8.0,5.0,Referral,4329.8,294.43,4035.37,0,0,2025-06,Q2
+ORD10496,CUST1141,2025-06-11,South,Kochi,New,Fashion,1951.56,2.3,Debit Card,Delivered,7.0,5.0,Youtube,1951.56,44.89,1906.67,0,0,2025-06,Q2
+ORD10499,CUST1035,2025-06-11,West,Mumbai,Returning,Sports,2159.13,15.0,WALLET,Delivered,2.0,4.0,Email,2159.13,323.87,1835.26,0,0,2025-06,Q2
+ORD10289,CUST1078,2025-06-12,West,Ahmedabad,New,Fashion,4887.96,22.7,WALLET,Delivered,4.0,4.0,Instagram,4887.96,1109.57,3778.39,0,0,2025-06,Q2
+ORD10292,CUST1101,2025-06-12,West,Mumbai,Returning,Grocery,1960.45,13.8,WALLET,Delivered,5.0,3.0,Youtube,1960.45,270.54,1689.91,0,0,2025-06,Q2
+ORD10401,CUST1172,2025-06-12,West,Pune,Returning,Beauty,479.13,6.6,COD,Delivered,9.0,5.0,Youtube,479.13,31.62,447.51,0,0,2025-06,Q2
+ORD10091,CUST1007,2025-06-13,East,Bhubaneswar,New,Fashion,2222.69,26.6,WALLET,Delivered,3.0,3.0,Google Search,2222.69,591.24,1631.45,0,0,2025-06,Q2
+ORD10387,CUST1089,2025-06-14,North,Lucknow,New,Fashion,4559.68,2.3,COD,Cancelled,,3.0,Marketplace,4559.68,104.87,0.0,0,1,2025-06,Q2
+ORD10487,CUST1098,2025-06-14,West,Mumbai,New,Beauty,2671.21,16.3,WALLET,Delivered,3.0,3.0,Marketplace,2671.21,435.41,2235.8,0,0,2025-06,Q2
+ORD10456,CUST1148,2025-06-16,North,Delhi,Returning,Beauty,1706.63,10.8,WALLET,Cancelled,,3.0,Referral,1706.63,184.32,0.0,0,1,2025-06,Q2
+ORD10081,CUST1153,2025-06-18,West,Surat,Returning,Beauty,436.21,12.8,WALLET,Delivered,4.0,4.0,Marketplace,436.21,55.83,380.38,0,0,2025-06,Q2
+ORD10144,CUST1172,2025-06-19,West,Pune,Returning,Grocery,679.33,11.9,UPI,Delivered,9.0,5.0,Youtube,679.33,80.84,598.49,0,0,2025-06,Q2
+ORD10193,CUST1145,2025-06-19,North,Lucknow,Returning,Electronics,20329.24,8.2,WALLET,Delivered,8.0,4.0,Email,20329.24,1667.0,18662.24,0,0,2025-06,Q2
+ORD10211,CUST1166,2025-06-19,East,Guwahati,New,Home & Kitchen,5330.05,22.9,UPI,Delivered,8.0,2.0,Google Search,5330.05,1220.58,4109.47,0,0,2025-06,Q2
+ORD10276,CUST1017,2025-06-19,South,Chennai,New,Electronics,16140.91,13.6,UPI,Delivered,3.0,4.0,Google Search,16140.91,2195.16,13945.75,0,0,2025-06,Q2
+ORD10385,CUST1107,2025-06-19,West,Surat,New,Home & Kitchen,3987.7,19.5,Debit Card,Returned,,4.0,Youtube,3987.7,777.6,0.0,1,0,2025-06,Q2
+ORD10400,CUST1141,2025-06-19,South,Kochi,New,Electronics,16711.41,11.5,Credit Card,Delivered,7.0,5.0,Youtube,16711.41,1921.81,14789.6,0,0,2025-06,Q2
+ORD10078,CUST1096,2025-06-21,North,Lucknow,Loyal,Sports,3401.94,2.0,Debit Card,Delivered,3.0,3.0,Google Search,3401.94,68.04,3333.9,0,0,2025-06,Q2
+ORD10331,CUST1033,2025-06-21,South,Bengaluru,New,Beauty,2229.52,4.4,WALLET,Returned,,1.0,Youtube,2229.52,98.1,0.0,1,0,2025-06,Q2
+ORD10340,CUST1017,2025-06-22,South,Chennai,New,Grocery,849.78,20.3,WALLET,Delivered,8.0,3.0,Google Search,849.78,172.51,677.27,0,0,2025-06,Q2
+ORD10035,CUST1066,2025-06-23,North,Chandigarh,Returning,Sports,5692.03,20.5,UPI,Cancelled,,4.0,Youtube,5692.03,1166.87,0.0,0,1,2025-06,Q2
+ORD10241,CUST1123,2025-06-25,North,Jaipur,New,Electronics,14979.68,2.9,UPI,Returned,,4.0,Marketplace,14979.68,434.41,0.0,1,0,2025-06,Q2
+ORD10352,CUST1092,2025-06-25,East,Bhubaneswar,New,Grocery,2393.46,1.2,UPI,Delivered,4.0,3.0,Google Search,2393.46,28.72,2364.74,0,0,2025-06,Q2
+ORD10449,CUST1157,2025-06-25,East,Patna,New,Grocery,588.81,0.4,Credit Card,Delivered,7.0,5.0,Referral,588.81,2.36,586.45,0,0,2025-06,Q2
+ORD10512,CUST1014,2025-06-25,North,Chandigarh,New,Electronics,15586.25,11.4,Debit Card,Delivered,3.0,3.0,Youtube,15586.25,1776.83,13809.42,0,0,2025-06,Q2
+ORD10160,CUST1006,2025-06-26,East,Kolkata,Returning,Fashion,4154.68,5.2,NET BANKING,Delivered,3.0,3.0,Google Search,4154.68,216.04,3938.64,0,0,2025-06,Q2
+ORD10305,CUST1145,2025-06-26,North,Lucknow,Returning,Electronics,18499.62,12.3,NET BANKING,Delivered,8.0,4.0,Email,18499.62,2275.45,16224.17,0,0,2025-06,Q2
+ORD10467,CUST1106,2025-06-26,North,Jaipur,New,Electronics,8539.32,15.5,COD,Delivered,6.0,3.0,Marketplace,8539.32,1323.59,7215.73,0,0,2025-06,Q2
+ORD10597,CUST1099,2025-06-26,South,Kochi,New,Electronics,11572.11,25.7,WALLET,Delivered,2.0,3.0,Instagram,11572.11,2974.03,8598.08,0,0,2025-06,Q2
+ORD10165,CUST1119,2025-06-27,East,Bhubaneswar,New,Beauty,1723.45,10.9,Debit Card,Delivered,4.0,3.0,Youtube,1723.45,187.86,1535.59,0,0,2025-06,Q2
+ORD10293,CUST1145,2025-06-27,North,Lucknow,Returning,Electronics,12815.31,13.0,Credit Card,Delivered,7.0,5.0,Email,12815.31,1665.99,11149.32,0,0,2025-06,Q2
+ORD10503,CUST1165,2025-06-28,West,Ahmedabad,New,Fashion,3760.63,7.2,COD,Delivered,8.0,5.0,Referral,3760.63,270.77,3489.86,0,0,2025-06,Q2
+ORD10510,CUST1090,2025-06-29,South,Bengaluru,New,Electronics,9448.45,19.2,NET BANKING,Delivered,9.0,4.0,Marketplace,9448.45,1814.1,7634.35,0,0,2025-06,Q2
+ORD10104,CUST1170,2025-06-30,South,Hyderabad,New,Fashion,2450.21,14.7,Debit Card,Delivered,8.0,3.0,Instagram,2450.21,360.18,2090.03,0,0,2025-06,Q2
+ORD10284,CUST1152,2025-06-30,East,Patna,Returning,Fashion,3794.28,21.1,NET BANKING,Delivered,4.0,2.0,Google Search,3794.28,800.59,2993.69,0,0,2025-06,Q2
+ORD10187,CUST1028,2025-07-01,North,Chandigarh,New,Sports,3383.12,10.5,COD,Delivered,6.0,4.0,Email,3383.12,355.23,3027.89,0,0,2025-07,Q3
+ORD10567,CUST1153,2025-07-02,West,Surat,Returning,Grocery,1628.26,10.7,Debit Card,Delivered,6.0,4.0,Marketplace,1628.26,174.22,1454.04,0,0,2025-07,Q3
+ORD10223,CUST1043,2025-07-03,South,Hyderabad,New,Home & Kitchen,1777.49,19.2,COD,Delivered,2.0,4.0,Instagram,1777.49,341.28,1436.21,0,0,2025-07,Q3
+ORD10355,CUST1124,2025-07-03,South,Bengaluru,Returning,Grocery,1743.22,19.9,WALLET,Delivered,2.0,4.0,Marketplace,1743.22,346.9,1396.32,0,0,2025-07,Q3
+ORD10613,CUST1177,2025-07-03,North,Delhi,Returning,Grocery,1281.86,12.3,WALLET,Delivered,7.0,5.0,Google Search,1281.86,157.67,1124.19,0,0,2025-07,Q3
+ORD10112,CUST1131,2025-07-04,East,Patna,New,Electronics,23669.94,17.5,COD,Delivered,7.0,5.0,Youtube,23669.94,4142.24,19527.7,0,0,2025-07,Q3
+ORD10318,CUST1050,2025-07-04,East,Kolkata,New,Grocery,620.71,21.8,Debit Card,Delivered,5.0,4.0,Youtube,620.71,135.31,485.4,0,0,2025-07,Q3
+ORD10454,CUST1056,2025-07-04,East,Bhubaneswar,New,Grocery,1268.87,11.3,NET BANKING,Delivered,7.0,3.0,Marketplace,1268.87,143.38,1125.49,0,0,2025-07,Q3
+ORD10249,CUST1004,2025-07-07,North,Delhi,New,Sports,5635.58,9.6,NET BANKING,Returned,,3.0,Email,5635.58,541.02,0.0,1,0,2025-07,Q3
+ORD10406,CUST1055,2025-07-07,North,Jaipur,Loyal,Grocery,1786.14,10.0,Credit Card,Delivered,8.0,4.0,Google Search,1786.14,178.61,1607.53,0,0,2025-07,Q3
+ORD10234,CUST1116,2025-07-08,South,Bengaluru,Loyal,Electronics,25120.89,13.0,COD,Delivered,9.0,4.0,Marketplace,25120.89,3265.72,21855.17,0,0,2025-07,Q3
+ORD10122,CUST1037,2025-07-09,West,Pune,New,Fashion,3703.47,4.1,NET BANKING,Cancelled,,3.0,Email,3703.47,151.84,0.0,0,1,2025-07,Q3
+ORD10261,CUST1168,2025-07-10,South,Kochi,New,Fashion,1879.29,1.4,NET BANKING,Delivered,3.0,4.0,Referral,1879.29,26.31,1852.98,0,0,2025-07,Q3
+ORD10267,CUST1012,2025-07-10,South,Bengaluru,Returning,Sports,5434.08,5.2,WALLET,Delivered,9.0,4.0,Youtube,5434.08,282.57,5151.51,0,0,2025-07,Q3
+ORD10314,CUST1102,2025-07-10,West,Surat,New,Grocery,928.01,18.1,Debit Card,Delivered,2.0,5.0,Referral,928.01,167.97,760.04,0,0,2025-07,Q3
+ORD10332,CUST1023,2025-07-10,West,Ahmedabad,New,Electronics,6757.88,20.5,NET BANKING,Delivered,6.0,4.0,Youtube,6757.88,1385.37,5372.51,0,0,2025-07,Q3
+ORD10026,CUST1043,2025-07-11,South,Hyderabad,New,Beauty,2728.59,0.0,Credit Card,Delivered,8.0,4.0,Instagram,2728.59,0.0,2728.59,0,0,2025-07,Q3
+ORD10155,CUST1158,2025-07-11,South,Hyderabad,New,Electronics,23053.4,10.6,WALLET,Delivered,8.0,3.0,Referral,23053.4,2443.66,20609.74,0,0,2025-07,Q3
+ORD10184,CUST1162,2025-07-11,South,Kochi,Returning,Electronics,17499.16,1.1,NET BANKING,Delivered,2.0,3.0,Marketplace,17499.16,192.49,17306.67,0,0,2025-07,Q3
+ORD10388,CUST1030,2025-07-11,North,Lucknow,Returning,Fashion,2884.09,6.6,NET BANKING,Returned,,2.0,Youtube,2884.09,190.35,0.0,1,0,2025-07,Q3
+ORD10023,CUST1068,2025-07-14,West,Surat,New,Fashion,3585.44,10.3,Debit Card,Returned,,1.0,Google Search,3585.44,369.3,0.0,1,0,2025-07,Q3
+ORD10141,CUST1123,2025-07-14,North,Jaipur,New,Fashion,4694.02,4.6,Debit Card,Delivered,8.0,3.0,Marketplace,4694.02,215.92,4478.1,0,0,2025-07,Q3
+ORD10177,CUST1179,2025-07-14,South,Kochi,New,Home & Kitchen,2316.91,7.7,NET BANKING,Delivered,9.0,4.0,Email,2316.91,178.4,2138.51,0,0,2025-07,Q3
+ORD10196,CUST1126,2025-07-14,North,Chandigarh,New,Electronics,14077.44,15.9,NET BANKING,Delivered,3.0,5.0,Marketplace,14077.44,2238.31,11839.13,0,0,2025-07,Q3
+ORD10020,CUST1099,2025-07-15,South,Kochi,New,Electronics,19017.09,0.0,WALLET,Delivered,8.0,3.0,Instagram,19017.09,0.0,19017.09,0,0,2025-07,Q3
+ORD10162,CUST1035,2025-07-15,West,Mumbai,Returning,Grocery,2448.08,15.3,COD,Delivered,9.0,4.0,Email,2448.08,374.56,2073.52,0,0,2025-07,Q3
+ORD10277,CUST1119,2025-07-15,East,Bhubaneswar,New,Electronics,22315.72,5.2,Credit Card,Delivered,8.0,4.0,Youtube,22315.72,1160.42,21155.3,0,0,2025-07,Q3
+ORD10423,CUST1108,2025-07-15,South,Chennai,New,Fashion,598.82,8.9,Debit Card,Returned,,3.0,Youtube,598.82,53.29,0.0,1,0,2025-07,Q3
+ORD10476,CUST1101,2025-07-15,West,Mumbai,Returning,Electronics,12237.26,22.0,UPI,Delivered,2.0,4.0,Youtube,12237.26,2692.2,9545.06,0,0,2025-07,Q3
+ORD10607,CUST1171,2025-07-15,South,Bengaluru,New,Grocery,909.0,15.8,Debit Card,Delivered,8.0,4.0,Email,909.0,143.62,765.38,0,0,2025-07,Q3
+ORD10245,CUST1176,2025-07-16,North,Chandigarh,Returning,Fashion,1398.33,16.3,COD,Delivered,7.0,3.0,Marketplace,1398.33,227.93,1170.4,0,0,2025-07,Q3
+ORD10295,CUST1054,2025-07-17,North,Delhi,New,Electronics,3305.04,20.6,COD,Returned,,2.0,Instagram,3305.04,680.84,0.0,1,0,2025-07,Q3
+ORD10392,CUST1046,2025-07-18,North,Lucknow,New,Grocery,1460.5,5.1,WALLET,Delivered,9.0,4.0,Youtube,1460.5,74.49,1386.01,0,0,2025-07,Q3
+ORD10197,CUST1076,2025-07-19,North,Jaipur,Loyal,Grocery,2044.72,13.8,Debit Card,Delivered,7.0,5.0,Referral,2044.72,282.17,1762.55,0,0,2025-07,Q3
+ORD10462,CUST1102,2025-07-19,West,Surat,New,Home & Kitchen,8965.52,24.5,Credit Card,Delivered,6.0,4.0,Referral,8965.52,2196.55,6768.97,0,0,2025-07,Q3
+ORD10615,CUST1166,2025-07-19,East,Guwahati,New,Electronics,14109.36,5.1,WALLET,Delivered,3.0,4.0,Google Search,14109.36,719.58,13389.78,0,0,2025-07,Q3
+ORD10080,CUST1021,2025-07-20,North,Lucknow,New,Home & Kitchen,1787.0,14.2,Credit Card,Cancelled,,3.0,Google Search,1787.0,253.75,0.0,0,1,2025-07,Q3
+ORD10247,CUST1007,2025-07-20,East,Bhubaneswar,New,Grocery,1696.25,0.0,WALLET,Delivered,6.0,2.0,Google Search,1696.25,0.0,1696.25,0,0,2025-07,Q3
+ORD10566,CUST1114,2025-07-20,North,Delhi,Loyal,Electronics,3239.83,7.3,WALLET,Delivered,4.0,4.0,Marketplace,3239.83,236.51,3003.32,0,0,2025-07,Q3
+ORD10611,CUST1164,2025-07-20,South,Hyderabad,New,Electronics,2639.95,0.0,NET BANKING,Delivered,2.0,4.0,Marketplace,2639.95,0.0,2639.95,0,0,2025-07,Q3
+ORD10367,CUST1105,2025-07-21,South,Hyderabad,Returning,Electronics,15360.91,6.1,COD,Delivered,5.0,2.0,Marketplace,15360.91,937.02,14423.89,0,0,2025-07,Q3
+ORD10397,CUST1142,2025-07-21,North,Jaipur,Returning,Grocery,481.23,7.0,Debit Card,Delivered,3.0,4.0,Marketplace,481.23,33.69,447.54,0,0,2025-07,Q3
+ORD10552,CUST1079,2025-07-22,North,Lucknow,Returning,Fashion,2928.97,0.0,Credit Card,Delivered,2.0,3.0,Instagram,2928.97,0.0,2928.97,0,0,2025-07,Q3
+ORD10147,CUST1010,2025-07-23,East,Patna,New,Sports,1461.86,17.3,Credit Card,Delivered,9.0,4.0,Instagram,1461.86,252.9,1208.96,0,0,2025-07,Q3
+ORD10341,CUST1035,2025-07-26,West,Mumbai,Returning,Fashion,4545.37,3.3,Credit Card,Delivered,2.0,5.0,Email,4545.37,150.0,4395.37,0,0,2025-07,Q3
+ORD10530,CUST1113,2025-07-27,East,Bhubaneswar,New,Grocery,1300.37,15.9,NET BANKING,Delivered,2.0,3.0,Google Search,1300.37,206.76,1093.61,0,0,2025-07,Q3
+ORD10316,CUST1114,2025-07-28,North,Delhi,Loyal,Grocery,1157.88,21.0,NET BANKING,Delivered,9.0,3.0,Marketplace,1157.88,243.15,914.73,0,0,2025-07,Q3
+ORD10039,CUST1157,2025-07-29,East,Patna,New,Electronics,3203.42,26.3,UPI,Returned,,2.0,Referral,3203.42,842.5,0.0,1,0,2025-07,Q3
+ORD10161,CUST1016,2025-07-29,West,Mumbai,Returning,Sports,878.61,16.2,Credit Card,Cancelled,,4.0,Email,878.61,142.33,0.0,0,1,2025-07,Q3
+ORD10207,CUST1119,2025-07-29,East,Bhubaneswar,New,Sports,1652.07,17.3,Credit Card,Delivered,9.0,3.0,Youtube,1652.07,285.81,1366.26,0,0,2025-07,Q3
+ORD10224,CUST1035,2025-07-29,West,Mumbai,Returning,Electronics,10323.56,20.6,COD,Delivered,9.0,3.0,Email,10323.56,2126.65,8196.91,0,0,2025-07,Q3
+ORD10312,CUST1145,2025-07-30,North,Lucknow,Returning,Grocery,1995.5,7.9,Debit Card,Returned,,2.0,Email,1995.5,157.64,0.0,1,0,2025-07,Q3
+ORD10427,CUST1138,2025-07-31,North,Delhi,Returning,Fashion,2080.96,18.5,Credit Card,Delivered,9.0,3.0,Referral,2080.96,384.98,1695.98,0,0,2025-07,Q3
+ORD10509,CUST1019,2025-07-31,West,Mumbai,Returning,Fashion,2377.3,0.0,Debit Card,Delivered,8.0,4.0,Google Search,2377.3,0.0,2377.3,0,0,2025-07,Q3
+ORD10554,CUST1161,2025-07-31,South,Kochi,Returning,Home & Kitchen,7866.88,19.1,WALLET,Returned,,2.0,Email,7866.88,1502.57,0.0,1,0,2025-07,Q3
+ORD10213,CUST1096,2025-08-01,North,Lucknow,Loyal,Fashion,4928.44,9.6,UPI,Delivered,3.0,3.0,Google Search,4928.44,473.13,4455.31,0,0,2025-08,Q3
+ORD10251,CUST1016,2025-08-01,West,Mumbai,Returning,Sports,2687.86,18.8,WALLET,Delivered,8.0,3.0,Email,2687.86,505.32,2182.54,0,0,2025-08,Q3
+ORD10492,CUST1120,2025-08-01,West,Surat,Returning,Grocery,291.65,23.9,WALLET,Delivered,7.0,3.0,Youtube,291.65,69.7,221.95,0,0,2025-08,Q3
+ORD10119,CUST1021,2025-08-02,North,Lucknow,New,Electronics,16040.27,0.0,COD,Delivered,2.0,4.0,Google Search,16040.27,0.0,16040.27,0,0,2025-08,Q3
+ORD10354,CUST1034,2025-08-02,West,Pune,Returning,Beauty,363.21,17.5,NET BANKING,Cancelled,,3.0,Google Search,363.21,63.56,0.0,0,1,2025-08,Q3
+ORD10048,CUST1061,2025-08-04,North,Delhi,Returning,Home & Kitchen,731.56,14.6,WALLET,Delivered,3.0,4.0,Instagram,731.56,106.81,624.75,0,0,2025-08,Q3
+ORD10353,CUST1103,2025-08-04,East,Bhubaneswar,Returning,Fashion,2499.08,3.2,UPI,Delivered,4.0,5.0,Google Search,2499.08,79.97,2419.11,0,0,2025-08,Q3
+ORD10029,CUST1174,2025-08-06,West,Surat,New,Home & Kitchen,1219.44,21.6,WALLET,Cancelled,,3.0,Referral,1219.44,263.4,0.0,0,1,2025-08,Q3
+ORD10062,CUST1041,2025-08-06,South,Kochi,Returning,Beauty,338.33,10.8,NET BANKING,Delivered,9.0,3.0,Youtube,338.33,36.54,301.79,0,0,2025-08,Q3
+ORD10585,CUST1022,2025-08-06,East,Patna,New,Electronics,19691.9,3.6,NET BANKING,Returned,,2.0,Google Search,19691.9,708.91,0.0,1,0,2025-08,Q3
+ORD10217,CUST1164,2025-08-08,South,Hyderabad,New,Beauty,1306.63,3.7,COD,Returned,,1.0,Marketplace,1306.63,48.35,0.0,1,0,2025-08,Q3
+ORD10402,CUST1085,2025-08-08,West,Mumbai,Loyal,Home & Kitchen,3945.81,13.8,UPI,Delivered,4.0,3.0,Referral,3945.81,544.52,3401.29,0,0,2025-08,Q3
+ORD10468,CUST1137,2025-08-09,East,Kolkata,New,Electronics,22270.36,14.8,Debit Card,Returned,,3.0,Marketplace,22270.36,3296.01,0.0,1,0,2025-08,Q3
+ORD10369,CUST1116,2025-08-10,South,Bengaluru,Loyal,Fashion,3812.83,1.9,NET BANKING,Delivered,9.0,5.0,Marketplace,3812.83,72.44,3740.39,0,0,2025-08,Q3
+ORD10600,CUST1081,2025-08-10,West,Surat,New,Sports,4254.82,22.7,NET BANKING,Returned,,3.0,Email,4254.82,965.84,0.0,1,0,2025-08,Q3
+ORD10299,CUST1024,2025-08-11,East,Patna,Loyal,Fashion,6525.58,11.8,UPI,Delivered,4.0,3.0,Referral,6525.58,770.02,5755.56,0,0,2025-08,Q3
+ORD10507,CUST1022,2025-08-11,East,Patna,New,Home & Kitchen,6859.65,9.0,Credit Card,Delivered,4.0,2.0,Google Search,6859.65,617.37,6242.28,0,0,2025-08,Q3
+ORD10582,CUST1061,2025-08-11,North,Delhi,Returning,Fashion,3113.75,18.4,WALLET,Delivered,5.0,4.0,Instagram,3113.75,572.93,2540.82,0,0,2025-08,Q3
+ORD10563,CUST1080,2025-08-14,North,Jaipur,New,Beauty,786.57,26.8,Debit Card,Delivered,3.0,4.0,Youtube,786.57,210.8,575.77,0,0,2025-08,Q3
+ORD10438,CUST1076,2025-08-15,North,Jaipur,Loyal,Fashion,1151.23,7.6,COD,Returned,,2.0,Referral,1151.23,87.49,0.0,1,0,2025-08,Q3
+ORD10466,CUST1164,2025-08-15,South,Hyderabad,New,Beauty,1066.05,20.9,Debit Card,Delivered,6.0,5.0,Marketplace,1066.05,222.8,843.25,0,0,2025-08,Q3
+ORD10525,CUST1038,2025-08-15,North,Chandigarh,New,Beauty,2342.22,24.6,Credit Card,Delivered,6.0,4.0,Instagram,2342.22,576.19,1766.03,0,0,2025-08,Q3
+ORD10609,CUST1166,2025-08-15,East,Guwahati,New,Home & Kitchen,1807.53,13.9,UPI,Delivered,6.0,4.0,Google Search,1807.53,251.25,1556.28,0,0,2025-08,Q3
+ORD10107,CUST1099,2025-08-16,South,Kochi,New,Sports,677.12,11.8,NET BANKING,Delivered,3.0,3.0,Instagram,677.12,79.9,597.22,0,0,2025-08,Q3
+ORD10459,CUST1088,2025-08-16,South,Chennai,Loyal,Electronics,10361.68,15.5,WALLET,Delivered,7.0,5.0,Marketplace,10361.68,1606.06,8755.62,0,0,2025-08,Q3
+ORD10018,CUST1077,2025-08-17,West,Ahmedabad,Returning,Grocery,1511.82,3.6,Debit Card,Delivered,9.0,4.0,Google Search,1511.82,54.43,1457.39,0,0,2025-08,Q3
+ORD10294,CUST1163,2025-08-17,North,Jaipur,New,Grocery,357.51,20.1,Debit Card,Delivered,2.0,3.0,Marketplace,357.51,71.86,285.65,0,0,2025-08,Q3
+ORD10408,CUST1062,2025-08-17,East,Bhubaneswar,New,Grocery,2044.37,15.8,Credit Card,Delivered,4.0,4.0,Instagram,2044.37,323.01,1721.36,0,0,2025-08,Q3
+ORD10086,CUST1113,2025-08-18,East,Bhubaneswar,New,Electronics,9887.45,18.4,Credit Card,Cancelled,,4.0,Google Search,9887.45,1819.29,0.0,0,1,2025-08,Q3
+ORD10599,CUST1175,2025-08-18,South,Hyderabad,Loyal,Beauty,1736.08,6.0,WALLET,Delivered,8.0,3.0,Marketplace,1736.08,104.16,1631.92,0,0,2025-08,Q3
+ORD10076,CUST1167,2025-08-19,North,Lucknow,Returning,Electronics,15231.13,0.0,Debit Card,Delivered,3.0,4.0,Instagram,15231.13,0.0,15231.13,0,0,2025-08,Q3
+ORD10090,CUST1042,2025-08-19,West,Surat,New,Fashion,4563.41,17.4,Debit Card,Cancelled,,3.0,Instagram,4563.41,794.03,0.0,0,1,2025-08,Q3
+ORD10364,CUST1117,2025-08-21,South,Hyderabad,Returning,Sports,2497.38,13.3,NET BANKING,Delivered,7.0,3.0,Marketplace,2497.38,332.15,2165.23,0,0,2025-08,Q3
+ORD10099,CUST1119,2025-08-23,East,Bhubaneswar,New,Sports,3130.92,15.1,Debit Card,Delivered,2.0,3.0,Youtube,3130.92,472.77,2658.15,0,0,2025-08,Q3
+ORD10447,CUST1139,2025-08-23,South,Bengaluru,Returning,Electronics,9509.81,14.3,UPI,Returned,,2.0,Instagram,9509.81,1359.9,0.0,1,0,2025-08,Q3
+ORD10237,CUST1125,2025-08-24,East,Patna,New,Grocery,2250.26,21.1,UPI,Delivered,2.0,3.0,Marketplace,2250.26,474.8,1775.46,0,0,2025-08,Q3
+ORD10500,CUST1071,2025-08-24,South,Chennai,New,Sports,3310.99,17.7,Credit Card,Delivered,7.0,5.0,Referral,3310.99,586.05,2724.94,0,0,2025-08,Q3
+ORD10011,CUST1104,2025-08-25,East,Patna,Returning,Grocery,2087.58,1.1,UPI,Delivered,8.0,5.0,Youtube,2087.58,22.96,2064.62,0,0,2025-08,Q3
+ORD10270,CUST1116,2025-08-27,South,Bengaluru,Loyal,Fashion,854.45,14.8,COD,Delivered,7.0,4.0,Marketplace,854.45,126.46,727.99,0,0,2025-08,Q3
+ORD10568,CUST1051,2025-08-27,North,Lucknow,New,Beauty,2077.44,12.9,NET BANKING,Cancelled,,3.0,Instagram,2077.44,267.99,0.0,0,1,2025-08,Q3
+ORD10005,CUST1043,2025-08-28,South,Hyderabad,New,Grocery,1547.35,11.0,WALLET,Returned,,2.0,Instagram,1547.35,170.21,0.0,1,0,2025-08,Q3
+ORD10002,CUST1055,2025-08-29,North,Jaipur,Loyal,Fashion,896.03,8.6,UPI,Delivered,6.0,4.0,Google Search,896.03,77.06,818.97,0,0,2025-08,Q3
+ORD10178,CUST1167,2025-08-29,North,Lucknow,Returning,Fashion,1602.18,10.0,Credit Card,Delivered,7.0,3.0,Instagram,1602.18,160.22,1441.96,0,0,2025-08,Q3
+ORD10333,CUST1076,2025-08-30,North,Jaipur,Loyal,Home & Kitchen,1768.51,1.8,NET BANKING,Delivered,5.0,3.0,Referral,1768.51,31.83,1736.68,0,0,2025-08,Q3
+ORD10344,CUST1013,2025-08-31,South,Bengaluru,Returning,Beauty,1365.97,12.4,Credit Card,Delivered,4.0,3.0,Google Search,1365.97,169.38,1196.59,0,0,2025-08,Q3
+ORD10461,CUST1065,2025-08-31,North,Jaipur,Loyal,Sports,4875.24,14.3,UPI,Delivered,2.0,4.0,Email,4875.24,697.16,4178.08,0,0,2025-08,Q3
+ORD10145,CUST1175,2025-09-01,South,Hyderabad,Loyal,Grocery,199.47,0.8,WALLET,Delivered,9.0,5.0,Marketplace,199.47,1.6,197.87,0,0,2025-09,Q3
+ORD10113,CUST1142,2025-09-03,North,Jaipur,Returning,Electronics,21430.27,15.0,COD,Delivered,8.0,5.0,Marketplace,21430.27,3214.54,18215.73,0,0,2025-09,Q3
+ORD10142,CUST1038,2025-09-03,North,Chandigarh,New,Fashion,1722.1,2.7,Credit Card,Delivered,5.0,5.0,Instagram,1722.1,46.5,1675.6,0,0,2025-09,Q3
+ORD10374,CUST1139,2025-09-03,South,Bengaluru,Returning,Beauty,1101.67,11.8,WALLET,Delivered,8.0,4.0,Instagram,1101.67,130.0,971.67,0,0,2025-09,Q3
+ORD10553,CUST1050,2025-09-04,East,Kolkata,New,Fashion,1953.51,3.7,Credit Card,Returned,,1.0,Youtube,1953.51,72.28,0.0,1,0,2025-09,Q3
+ORD10015,CUST1166,2025-09-05,East,Guwahati,New,Grocery,1320.18,16.0,Credit Card,Delivered,9.0,3.0,Google Search,1320.18,211.23,1108.95,0,0,2025-09,Q3
+ORD10409,CUST1145,2025-09-05,North,Lucknow,Returning,Sports,4125.77,14.9,Debit Card,Cancelled,,4.0,Email,4125.77,614.74,0.0,0,1,2025-09,Q3
+ORD10083,CUST1093,2025-09-06,North,Chandigarh,Returning,Electronics,8656.83,13.1,Credit Card,Cancelled,,4.0,Referral,8656.83,1134.04,0.0,0,1,2025-09,Q3
+ORD10280,CUST1140,2025-09-06,South,Bengaluru,New,Grocery,2474.1,13.5,NET BANKING,Delivered,7.0,3.0,Email,2474.1,334.0,2140.1,0,0,2025-09,Q3
+ORD10222,CUST1047,2025-09-07,East,Bhubaneswar,New,Fashion,1049.25,25.6,NET BANKING,Delivered,4.0,3.0,Youtube,1049.25,268.61,780.64,0,0,2025-09,Q3
+ORD10584,CUST1172,2025-09-07,West,Pune,Returning,Electronics,2057.58,3.0,Credit Card,Delivered,8.0,5.0,Youtube,2057.58,61.73,1995.85,0,0,2025-09,Q3
+ORD10490,CUST1052,2025-09-08,South,Kochi,New,Electronics,6053.89,2.0,UPI,Delivered,6.0,4.0,Google Search,6053.89,121.08,5932.81,0,0,2025-09,Q3
+ORD10366,CUST1088,2025-09-10,South,Chennai,Loyal,Fashion,4307.92,6.3,WALLET,Delivered,4.0,4.0,Marketplace,4307.92,271.4,4036.52,0,0,2025-09,Q3
+ORD10202,CUST1112,2025-09-11,North,Jaipur,New,Fashion,1777.86,8.7,NET BANKING,Cancelled,,3.0,Youtube,1777.86,154.67,0.0,0,1,2025-09,Q3
+ORD10577,CUST1154,2025-09-11,East,Guwahati,Returning,Electronics,19872.28,9.7,UPI,Delivered,2.0,4.0,Referral,19872.28,1927.61,17944.67,0,0,2025-09,Q3
+ORD10102,CUST1112,2025-09-12,North,Jaipur,New,Grocery,1895.77,6.2,Debit Card,Delivered,9.0,2.0,Youtube,1895.77,117.54,1778.23,0,0,2025-09,Q3
+ORD10125,CUST1081,2025-09-12,West,Surat,New,Electronics,5337.4,14.1,UPI,Delivered,2.0,3.0,Email,5337.4,752.57,4584.83,0,0,2025-09,Q3
+ORD10610,CUST1009,2025-09-12,West,Ahmedabad,Returning,Electronics,14483.85,5.7,WALLET,Delivered,4.0,3.0,Instagram,14483.85,825.58,13658.27,0,0,2025-09,Q3
+ORD10189,CUST1104,2025-09-13,East,Patna,Returning,Fashion,2941.43,9.0,WALLET,Delivered,8.0,4.0,Youtube,2941.43,264.73,2676.7,0,0,2025-09,Q3
+ORD10361,CUST1165,2025-09-13,West,Ahmedabad,New,Fashion,4157.68,8.7,Debit Card,Delivered,9.0,5.0,Referral,4157.68,361.72,3795.96,0,0,2025-09,Q3
+ORD10617,CUST1152,2025-09-13,East,Patna,Returning,Electronics,10430.64,14.9,UPI,Delivered,9.0,3.0,Google Search,10430.64,1554.17,8876.47,0,0,2025-09,Q3
+ORD10065,CUST1031,2025-09-14,West,Surat,New,Electronics,18383.71,21.7,UPI,Delivered,7.0,2.0,Google Search,18383.71,3989.27,14394.44,0,0,2025-09,Q3
+ORD10130,CUST1025,2025-09-14,South,Chennai,Loyal,Fashion,4804.88,13.6,UPI,Delivered,2.0,4.0,Email,4804.88,653.46,4151.42,0,0,2025-09,Q3
+ORD10413,CUST1058,2025-09-14,West,Surat,Loyal,Home & Kitchen,4692.67,10.6,COD,Delivered,4.0,4.0,Referral,4692.67,497.42,4195.25,0,0,2025-09,Q3
+ORD10117,CUST1051,2025-09-15,North,Lucknow,New,Beauty,1741.36,11.4,NET BANKING,Delivered,4.0,3.0,Instagram,1741.36,198.52,1542.84,0,0,2025-09,Q3
+ORD10307,CUST1061,2025-09-15,North,Delhi,Returning,Home & Kitchen,1262.22,16.8,NET BANKING,Returned,,1.0,Instagram,1262.22,212.05,0.0,1,0,2025-09,Q3
+ORD10339,CUST1064,2025-09-15,North,Jaipur,Returning,Electronics,21269.07,15.9,Credit Card,Delivered,6.0,5.0,Marketplace,21269.07,3381.78,17887.29,0,0,2025-09,Q3
+ORD10407,CUST1151,2025-09-15,North,Lucknow,New,Beauty,1013.8,13.6,WALLET,Delivered,2.0,3.0,Youtube,1013.8,137.88,875.92,0,0,2025-09,Q3
+ORD10157,CUST1115,2025-09-16,South,Kochi,New,Home & Kitchen,3637.99,16.6,NET BANKING,Delivered,5.0,3.0,Instagram,3637.99,603.91,3034.08,0,0,2025-09,Q3
+ORD10359,CUST1143,2025-09-16,West,Pune,Returning,Grocery,1589.35,8.4,COD,Delivered,9.0,4.0,Email,1589.35,133.51,1455.84,0,0,2025-09,Q3
+ORD10384,CUST1092,2025-09-16,East,Bhubaneswar,New,Electronics,17510.53,14.5,Credit Card,Cancelled,,4.0,Google Search,17510.53,2539.03,0.0,0,1,2025-09,Q3
+ORD10384,CUST1092,2025-09-16,East,Bhubaneswar,New,Electronics,17510.53,14.5,Credit Card,Cancelled,,4.0,Google Search,17510.53,2539.03,0.0,0,1,2025-09,Q3
+ORD10132,CUST1157,2025-09-18,East,Patna,New,Fashion,2206.59,8.9,WALLET,Delivered,9.0,3.0,Referral,2206.59,196.39,2010.2,0,0,2025-09,Q3
+ORD10537,CUST1030,2025-09-19,North,Lucknow,Returning,Beauty,1974.4,7.6,COD,Delivered,4.0,5.0,Youtube,1974.4,150.05,1824.35,0,0,2025-09,Q3
+ORD10398,CUST1054,2025-09-20,North,Delhi,New,Beauty,2728.93,31.4,Credit Card,Delivered,4.0,4.0,Instagram,2728.93,856.88,1872.05,0,0,2025-09,Q3
+ORD10131,CUST1010,2025-09-21,East,Patna,New,Electronics,9193.5,2.9,Debit Card,Delivered,4.0,3.0,Instagram,9193.5,266.61,8926.89,0,0,2025-09,Q3
+ORD10231,CUST1072,2025-09-21,North,Lucknow,Loyal,Home & Kitchen,2707.48,8.6,Credit Card,Delivered,3.0,4.0,Referral,2707.48,232.84,2474.64,0,0,2025-09,Q3
+ORD10452,CUST1003,2025-09-22,North,Delhi,Returning,Electronics,12891.07,13.3,NET BANKING,Cancelled,,4.0,Instagram,12891.07,1714.51,0.0,0,1,2025-09,Q3
+ORD10560,CUST1088,2025-09-22,South,Chennai,Loyal,Sports,5572.85,7.2,Credit Card,Delivered,4.0,5.0,Marketplace,5572.85,401.25,5171.6,0,0,2025-09,Q3
+ORD10345,CUST1178,2025-09-24,South,Hyderabad,Returning,Beauty,225.05,7.0,NET BANKING,Delivered,6.0,3.0,Instagram,225.05,15.75,209.3,0,0,2025-09,Q3
+ORD10077,CUST1022,2025-09-25,East,Patna,New,Home & Kitchen,2048.49,13.6,Debit Card,Delivered,4.0,4.0,Google Search,2048.49,278.59,1769.9,0,0,2025-09,Q3
+ORD10618,CUST1010,2025-09-25,East,Patna,New,Fashion,1952.51,13.8,WALLET,Delivered,9.0,3.0,Instagram,1952.51,269.45,1683.06,0,0,2025-09,Q3
+ORD10171,CUST1127,2025-09-26,North,Chandigarh,Returning,Electronics,9446.01,15.2,WALLET,Delivered,7.0,3.0,Marketplace,9446.01,1435.79,8010.22,0,0,2025-09,Q3
+ORD10317,CUST1096,2025-09-26,North,Lucknow,Loyal,Grocery,1549.91,1.9,Credit Card,Delivered,2.0,2.0,Google Search,1549.91,29.45,1520.46,0,0,2025-09,Q3
+ORD10523,CUST1036,2025-09-26,West,Mumbai,New,Home & Kitchen,6345.01,18.2,COD,Delivered,4.0,4.0,Referral,6345.01,1154.79,5190.22,0,0,2025-09,Q3
+ORD10063,CUST1114,2025-09-27,North,Delhi,Loyal,Fashion,1707.8,15.6,UPI,Delivered,6.0,4.0,Marketplace,1707.8,266.42,1441.38,0,0,2025-09,Q3
+ORD10084,CUST1058,2025-09-27,West,Surat,Loyal,Sports,1586.24,5.4,WALLET,Delivered,2.0,5.0,Referral,1586.24,85.66,1500.58,0,0,2025-09,Q3
+ORD10096,CUST1158,2025-09-27,South,Hyderabad,New,Fashion,3024.05,22.2,COD,Delivered,2.0,3.0,Referral,3024.05,671.34,2352.71,0,0,2025-09,Q3
+ORD10588,CUST1146,2025-09-27,East,Bhubaneswar,New,Home & Kitchen,3695.06,16.0,Debit Card,Cancelled,,3.0,Instagram,3695.06,591.21,0.0,0,1,2025-09,Q3
+ORD10138,CUST1084,2025-09-30,South,Bengaluru,New,Sports,3130.04,15.4,Debit Card,Cancelled,,4.0,Referral,3130.04,482.03,0.0,0,1,2025-09,Q3
+ORD10598,CUST1068,2025-09-30,West,Surat,New,Beauty,523.78,4.3,COD,Delivered,5.0,2.0,Google Search,523.78,22.52,501.26,0,0,2025-09,Q3
+ORD10282,CUST1136,2025-10-01,East,Patna,New,Fashion,3085.35,7.4,Credit Card,Delivered,2.0,4.0,Referral,3085.35,228.32,2857.03,0,0,2025-10,Q4
+ORD10473,CUST1164,2025-10-01,South,Hyderabad,New,Fashion,2481.73,19.0,Credit Card,Delivered,2.0,4.0,Marketplace,2481.73,471.53,2010.2,0,0,2025-10,Q4
+ORD10306,CUST1059,2025-10-02,East,Patna,Returning,Home & Kitchen,7661.7,7.8,NET BANKING,Delivered,9.0,3.0,Google Search,7661.7,597.61,7064.09,0,0,2025-10,Q4
+ORD10040,CUST1036,2025-10-03,West,Mumbai,New,Electronics,2626.11,13.0,COD,Delivered,4.0,2.0,Referral,2626.11,341.39,2284.72,0,0,2025-10,Q4
+ORD10225,CUST1114,2025-10-03,North,Delhi,Loyal,Home & Kitchen,1432.75,14.3,Credit Card,Delivered,6.0,4.0,Marketplace,1432.75,204.88,1227.87,0,0,2025-10,Q4
+ORD10444,CUST1028,2025-10-05,North,Chandigarh,New,Electronics,3542.42,8.8,UPI,Returned,,2.0,Email,3542.42,311.73,0.0,1,0,2025-10,Q4
+ORD10564,CUST1039,2025-10-05,South,Kochi,New,Electronics,4341.02,17.4,NET BANKING,Delivered,7.0,4.0,Email,4341.02,755.34,3585.68,0,0,2025-10,Q4
+ORD10100,CUST1052,2025-10-06,South,Kochi,New,Electronics,6228.23,16.2,COD,Cancelled,,4.0,Google Search,6228.23,1008.97,0.0,0,1,2025-10,Q4
+ORD10227,CUST1140,2025-10-07,South,Bengaluru,New,Grocery,1011.13,0.0,COD,Delivered,5.0,3.0,Email,1011.13,0.0,1011.13,0,0,2025-10,Q4
+ORD10264,CUST1160,2025-10-07,North,Jaipur,New,Electronics,9975.67,8.0,Credit Card,Cancelled,,4.0,Instagram,9975.67,798.05,0.0,0,1,2025-10,Q4
+ORD10051,CUST1114,2025-10-08,North,Delhi,Loyal,Electronics,4499.39,0.6,COD,Delivered,7.0,4.0,Marketplace,4499.39,27.0,4472.39,0,0,2025-10,Q4
+ORD10236,CUST1137,2025-10-08,East,Kolkata,New,Fashion,4852.39,4.3,NET BANKING,Delivered,4.0,4.0,Marketplace,4852.39,208.65,4643.74,0,0,2025-10,Q4
+ORD10464,CUST1170,2025-10-08,South,Hyderabad,New,Fashion,4609.25,22.9,COD,Returned,,3.0,Instagram,4609.25,1055.52,0.0,1,0,2025-10,Q4
+ORD10513,CUST1116,2025-10-08,South,Bengaluru,Loyal,Home & Kitchen,4352.0,17.0,NET BANKING,Delivered,9.0,4.0,Marketplace,4352.0,739.84,3612.16,0,0,2025-10,Q4
+ORD10362,CUST1031,2025-10-09,West,Surat,New,Sports,4597.81,3.4,UPI,Delivered,2.0,4.0,Google Search,4597.81,156.33,4441.48,0,0,2025-10,Q4
+ORD10185,CUST1164,2025-10-10,South,Hyderabad,New,Beauty,1925.25,10.6,COD,Returned,,2.0,Marketplace,1925.25,204.08,0.0,1,0,2025-10,Q4
+ORD10045,CUST1086,2025-10-11,South,Bengaluru,Returning,Electronics,4595.51,7.4,NET BANKING,Delivered,5.0,4.0,Referral,4595.51,340.07,4255.44,0,0,2025-10,Q4
+ORD10179,CUST1095,2025-10-11,East,Guwahati,Returning,Fashion,609.29,8.8,NET BANKING,Returned,,2.0,Instagram,609.29,53.62,0.0,1,0,2025-10,Q4
+ORD10057,CUST1080,2025-10-12,North,Jaipur,New,Fashion,3057.43,12.8,UPI,Delivered,7.0,4.0,Youtube,3057.43,391.35,2666.08,0,0,2025-10,Q4
+ORD10483,CUST1092,2025-10-13,East,Bhubaneswar,New,Beauty,2162.72,8.5,COD,Delivered,7.0,4.0,Google Search,2162.72,183.83,1978.89,0,0,2025-10,Q4
+ORD10038,CUST1098,2025-10-15,West,Mumbai,New,Grocery,2358.69,6.7,Debit Card,Returned,,2.0,Marketplace,2358.69,158.03,0.0,1,0,2025-10,Q4
+ORD10325,CUST1027,2025-10-15,South,Kochi,Returning,Electronics,23987.33,20.4,WALLET,Cancelled,,4.0,Email,23987.33,4893.42,0.0,0,1,2025-10,Q4
+ORD10377,CUST1139,2025-10-15,South,Bengaluru,Returning,Electronics,19871.38,1.6,WALLET,Delivered,5.0,4.0,Instagram,19871.38,317.94,19553.44,0,0,2025-10,Q4
+ORD10469,CUST1153,2025-10-15,West,Surat,Returning,Electronics,1960.24,5.3,COD,Delivered,8.0,4.0,Marketplace,1960.24,103.89,1856.35,0,0,2025-10,Q4
+ORD10544,CUST1046,2025-10-15,North,Lucknow,New,Electronics,8113.25,24.8,COD,Delivered,4.0,5.0,Youtube,8113.25,2012.09,6101.16,0,0,2025-10,Q4
+ORD10118,CUST1149,2025-10-16,East,Kolkata,Returning,Electronics,16423.87,11.6,UPI,Delivered,2.0,5.0,Email,16423.87,1905.17,14518.7,0,0,2025-10,Q4
+ORD10072,CUST1161,2025-10-17,South,Kochi,Returning,Home & Kitchen,6936.34,4.6,WALLET,Delivered,7.0,5.0,Email,6936.34,319.07,6617.27,0,0,2025-10,Q4
+ORD10526,CUST1049,2025-10-18,South,Kochi,New,Electronics,5901.37,30.4,NET BANKING,Delivered,5.0,3.0,Referral,5901.37,1794.02,4107.35,0,0,2025-10,Q4
+ORD10180,CUST1149,2025-10-19,East,Kolkata,Returning,Beauty,1025.54,7.1,COD,Delivered,5.0,3.0,Email,1025.54,72.81,952.73,0,0,2025-10,Q4
+ORD10501,CUST1036,2025-10-19,West,Mumbai,New,Fashion,4491.28,13.2,WALLET,Delivered,5.0,4.0,Referral,4491.28,592.85,3898.43,0,0,2025-10,Q4
+ORD10200,CUST1004,2025-10-20,North,Delhi,New,Fashion,2182.88,5.4,NET BANKING,Returned,,1.0,Email,2182.88,117.88,0.0,1,0,2025-10,Q4
+ORD10226,CUST1118,2025-10-21,East,Patna,Returning,Home & Kitchen,7088.4,0.0,Debit Card,Delivered,3.0,3.0,Google Search,7088.4,0.0,7088.4,0,0,2025-10,Q4
+ORD10383,CUST1083,2025-10-21,South,Hyderabad,New,Home & Kitchen,7097.75,21.0,NET BANKING,Returned,,3.0,Email,7097.75,1490.53,0.0,1,0,2025-10,Q4
+ORD10066,CUST1102,2025-10-22,West,Surat,New,Grocery,248.41,15.2,COD,Returned,,4.0,Referral,248.41,37.76,0.0,1,0,2025-10,Q4
+ORD10205,CUST1081,2025-10-22,West,Surat,New,Electronics,10640.92,26.0,Debit Card,Delivered,5.0,4.0,Email,10640.92,2766.64,7874.28,0,0,2025-10,Q4
+ORD10450,CUST1128,2025-10-22,North,Lucknow,Loyal,Fashion,2997.07,19.4,UPI,Delivered,5.0,3.0,Marketplace,2997.07,581.43,2415.64,0,0,2025-10,Q4
+ORD10124,CUST1075,2025-10-23,North,Jaipur,Loyal,Sports,6326.09,5.6,WALLET,Returned,,2.0,Referral,6326.09,354.26,0.0,1,0,2025-10,Q4
+ORD10257,CUST1086,2025-10-23,South,Bengaluru,Returning,Grocery,788.15,21.4,COD,Delivered,3.0,4.0,Referral,788.15,168.66,619.49,0,0,2025-10,Q4
+ORD10425,CUST1022,2025-10-23,East,Patna,New,Fashion,4432.13,0.7,NET BANKING,Delivered,3.0,4.0,Google Search,4432.13,31.02,4401.11,0,0,2025-10,Q4
+ORD10134,CUST1177,2025-10-24,North,Delhi,Returning,Home & Kitchen,5613.04,2.2,WALLET,Delivered,5.0,4.0,Google Search,5613.04,123.49,5489.55,0,0,2025-10,Q4
+ORD10133,CUST1145,2025-10-26,North,Lucknow,Returning,Fashion,4151.44,10.9,WALLET,Delivered,6.0,4.0,Email,4151.44,452.51,3698.93,0,0,2025-10,Q4
+ORD10311,CUST1160,2025-10-26,North,Lucknow,New,Home & Kitchen,7165.16,9.4,UPI,Delivered,3.0,3.0,Instagram,7165.16,673.53,6491.63,0,0,2025-10,Q4
+ORD10418,CUST1056,2025-10-26,East,Bhubaneswar,New,Fashion,4965.77,9.0,Credit Card,Returned,,2.0,Marketplace,4965.77,446.92,0.0,1,0,2025-10,Q4
+ORD10426,CUST1002,2025-10-27,South,Bengaluru,New,Fashion,1343.93,20.7,Debit Card,Delivered,6.0,4.0,Youtube,1343.93,278.19,1065.74,0,0,2025-10,Q4
+ORD10007,CUST1083,2025-10-28,South,Hyderabad,New,Home & Kitchen,816.27,8.1,WALLET,Delivered,2.0,4.0,Email,816.27,66.12,750.15,0,0,2025-10,Q4
+ORD10055,CUST1024,2025-10-28,East,Patna,Loyal,Grocery,413.79,4.8,WALLET,Delivered,7.0,4.0,Referral,413.79,19.86,393.93,0,0,2025-10,Q4
+ORD10068,CUST1177,2025-10-29,North,Delhi,Returning,Sports,983.71,7.0,COD,Returned,,2.0,Google Search,983.71,68.86,0.0,1,0,2025-10,Q4
+ORD10290,CUST1144,2025-10-29,North,Jaipur,Returning,Beauty,2799.77,13.4,COD,Delivered,4.0,3.0,Referral,2799.77,375.17,2424.6,0,0,2025-10,Q4
+ORD10368,CUST1049,2025-10-29,South,Kochi,New,Beauty,500.74,0.1,UPI,Returned,,3.0,Referral,500.74,0.5,0.0,1,0,2025-10,Q4
+ORD10021,CUST1167,2025-10-30,North,Lucknow,Returning,Sports,3223.31,12.4,UPI,Delivered,7.0,4.0,Instagram,3223.31,399.69,2823.62,0,0,2025-10,Q4
+ORD10415,CUST1059,2025-10-30,East,Patna,Returning,Fashion,1918.03,18.4,WALLET,Delivered,4.0,4.0,Google Search,1918.03,352.92,1565.11,0,0,2025-10,Q4
+ORD10419,CUST1160,2025-10-30,North,Jaipur,New,Beauty,939.66,9.2,Credit Card,Delivered,3.0,3.0,Instagram,939.66,86.45,853.21,0,0,2025-10,Q4
+ORD10574,CUST1041,2025-10-30,South,Kochi,Returning,Sports,2609.99,18.8,COD,Delivered,8.0,3.0,Youtube,2609.99,490.68,2119.31,0,0,2025-10,Q4
+ORD10561,CUST1010,2025-11-01,East,Patna,New,Fashion,3681.92,19.2,UPI,Returned,,2.0,Instagram,3681.92,706.93,0.0,1,0,2025-11,Q4
+ORD10604,CUST1057,2025-11-01,North,Delhi,New,Beauty,904.31,1.3,NET BANKING,Delivered,5.0,2.0,Marketplace,904.31,11.76,892.55,0,0,2025-11,Q4
+ORD10199,CUST1115,2025-11-02,South,Kochi,New,Home & Kitchen,4903.5,12.6,COD,Delivered,7.0,5.0,Instagram,4903.5,617.84,4285.66,0,0,2025-11,Q4
+ORD10208,CUST1163,2025-11-03,North,Jaipur,New,Fashion,1561.34,24.7,NET BANKING,Delivered,9.0,5.0,Marketplace,1561.34,385.65,1175.69,0,0,2025-11,Q4
+ORD10485,CUST1076,2025-11-03,North,Jaipur,Loyal,Home & Kitchen,5855.46,6.1,UPI,Delivered,4.0,5.0,Referral,5855.46,357.18,5498.28,0,0,2025-11,Q4
+ORD10414,CUST1043,2025-11-05,South,Hyderabad,New,Electronics,13222.82,2.2,WALLET,Delivered,3.0,3.0,Instagram,13222.82,290.9,12931.92,0,0,2025-11,Q4
+ORD10527,CUST1060,2025-11-06,South,Bengaluru,New,Electronics,2379.08,23.7,WALLET,Delivered,9.0,4.0,Email,2379.08,563.84,1815.24,0,0,2025-11,Q4
+ORD10370,CUST1046,2025-11-07,North,Lucknow,New,Beauty,685.22,0.0,NET BANKING,Delivered,7.0,5.0,Youtube,685.22,0.0,685.22,0,0,2025-11,Q4
+ORD10436,CUST1141,2025-11-07,South,Kochi,New,Fashion,4215.92,26.9,Credit Card,Cancelled,,3.0,Youtube,4215.92,1134.08,0.0,0,1,2025-11,Q4
+ORD10093,CUST1121,2025-11-08,South,Bengaluru,New,Fashion,423.16,5.4,NET BANKING,Returned,,2.0,Youtube,423.16,22.85,0.0,1,0,2025-11,Q4
+ORD10246,CUST1081,2025-11-08,West,Surat,New,Grocery,731.3,8.1,WALLET,Delivered,6.0,3.0,Email,731.3,59.24,672.06,0,0,2025-11,Q4
+ORD10431,CUST1038,2025-11-08,North,Chandigarh,New,Home & Kitchen,5641.06,22.6,WALLET,Delivered,2.0,3.0,Instagram,5641.06,1274.88,4366.18,0,0,2025-11,Q4
+ORD10540,CUST1160,2025-11-08,North,Jaipur,New,Grocery,177.69,25.6,Credit Card,Delivered,9.0,3.0,Instagram,177.69,45.49,132.2,0,0,2025-11,Q4
+ORD10109,CUST1100,2025-11-10,South,Bengaluru,New,Sports,1146.69,22.2,WALLET,Delivered,6.0,4.0,Youtube,1146.69,254.57,892.12,0,0,2025-11,Q4
+ORD10254,CUST1179,2025-11-10,South,Kochi,New,Fashion,4784.77,1.1,NET BANKING,Returned,,2.0,Email,4784.77,52.63,0.0,1,0,2025-11,Q4
+ORD10049,CUST1017,2025-11-11,South,Chennai,New,Home & Kitchen,7134.34,20.1,WALLET,Delivered,2.0,3.0,Google Search,7134.34,1434.0,5700.34,0,0,2025-11,Q4
+ORD10508,CUST1124,2025-11-12,South,Bengaluru,Returning,Home & Kitchen,4697.03,7.8,Credit Card,Delivered,5.0,2.0,Marketplace,4697.03,366.37,4330.66,0,0,2025-11,Q4
+ORD10550,CUST1001,2025-11-12,North,Lucknow,New,Electronics,12120.46,10.1,COD,Delivered,8.0,4.0,Google Search,12120.46,1224.17,10896.29,0,0,2025-11,Q4
+ORD10067,CUST1147,2025-11-13,South,Hyderabad,New,Fashion,3343.65,4.4,COD,Cancelled,,3.0,Youtube,3343.65,147.12,0.0,0,1,2025-11,Q4
+ORD10313,CUST1099,2025-11-13,South,Kochi,New,Beauty,1800.67,18.2,UPI,Delivered,8.0,3.0,Instagram,1800.67,327.72,1472.95,0,0,2025-11,Q4
+ORD10393,CUST1104,2025-11-13,East,Patna,Returning,Fashion,476.7,4.2,WALLET,Delivered,3.0,4.0,Youtube,476.7,20.02,456.68,0,0,2025-11,Q4
+ORD10443,CUST1128,2025-11-13,North,Lucknow,Loyal,Beauty,994.11,5.9,Credit Card,Delivered,7.0,3.0,Marketplace,994.11,58.65,935.46,0,0,2025-11,Q4
+ORD10203,CUST1158,2025-11-14,South,Hyderabad,New,Electronics,4174.79,6.1,COD,Cancelled,,4.0,Referral,4174.79,254.66,0.0,0,1,2025-11,Q4
+ORD10094,CUST1109,2025-11-15,North,Lucknow,New,Electronics,8195.86,14.4,UPI,Delivered,9.0,4.0,Instagram,8195.86,1180.2,7015.66,0,0,2025-11,Q4
+ORD10085,CUST1087,2025-11-16,East,Bhubaneswar,Loyal,Grocery,2000.61,11.2,WALLET,Delivered,4.0,3.0,Google Search,2000.61,224.07,1776.54,0,0,2025-11,Q4
+ORD10129,CUST1074,2025-11-16,North,Lucknow,Returning,Electronics,12994.47,5.5,Credit Card,Delivered,3.0,4.0,Youtube,12994.47,714.7,12279.77,0,0,2025-11,Q4
+ORD10324,CUST1097,2025-11-16,West,Surat,New,Grocery,1227.65,15.1,NET BANKING,Delivered,8.0,5.0,Referral,1227.65,185.38,1042.27,0,0,2025-11,Q4
+ORD10003,CUST1060,2025-11-17,South,Bengaluru,New,Fashion,1699.5,26.4,COD,Delivered,5.0,3.0,Email,1699.5,448.67,1250.83,0,0,2025-11,Q4
+ORD10482,CUST1064,2025-11-17,North,Jaipur,Returning,Electronics,3829.11,19.4,UPI,Delivered,2.0,2.0,Marketplace,3829.11,742.85,3086.26,0,0,2025-11,Q4
+ORD10216,CUST1045,2025-11-19,North,Delhi,New,Home & Kitchen,3379.31,16.2,Credit Card,Delivered,4.0,4.0,Referral,3379.31,547.45,2831.86,0,0,2025-11,Q4
+ORD10478,CUST1171,2025-11-19,South,Bengaluru,New,Sports,3099.54,17.9,WALLET,Delivered,2.0,4.0,Email,3099.54,554.82,2544.72,0,0,2025-11,Q4
+ORD10589,CUST1120,2025-11-19,West,Surat,Returning,Home & Kitchen,4995.2,22.3,WALLET,Delivered,3.0,4.0,Youtube,4995.2,1113.93,3881.27,0,0,2025-11,Q4
+ORD10592,CUST1010,2025-11-19,East,Patna,New,Beauty,1872.38,16.4,NET BANKING,Delivered,9.0,4.0,Instagram,1872.38,307.07,1565.31,0,0,2025-11,Q4
+ORD10457,CUST1131,2025-11-20,East,Patna,New,Home & Kitchen,6785.82,28.8,Credit Card,Delivered,4.0,3.0,Youtube,6785.82,1954.32,4831.5,0,0,2025-11,Q4
+ORD10465,CUST1035,2025-11-20,West,Mumbai,Returning,Sports,4335.93,14.6,NET BANKING,Delivered,8.0,4.0,Email,4335.93,633.05,3702.88,0,0,2025-11,Q4
+ORD10504,CUST1031,2025-11-20,West,Surat,New,Grocery,681.79,12.4,COD,Returned,,1.0,Google Search,681.79,84.54,0.0,1,0,2025-11,Q4
+ORD10235,CUST1084,2025-11-22,South,Bengaluru,New,Home & Kitchen,7897.83,5.3,UPI,Delivered,7.0,3.0,Referral,7897.83,418.58,7479.25,0,0,2025-11,Q4
+ORD10430,CUST1131,2025-11-22,East,Patna,New,Fashion,1955.81,9.0,UPI,Delivered,2.0,5.0,Youtube,1955.81,176.02,1779.79,0,0,2025-11,Q4
+ORD10248,CUST1014,2025-11-23,North,Chandigarh,New,Grocery,2014.38,21.8,NET BANKING,Delivered,3.0,5.0,Youtube,2014.38,439.13,1575.25,0,0,2025-11,Q4
+ORD10486,CUST1136,2025-11-23,East,Patna,New,Electronics,8363.93,1.0,NET BANKING,Returned,,1.0,Referral,8363.93,83.64,0.0,1,0,2025-11,Q4
+ORD10044,CUST1102,2025-11-24,West,Surat,New,Fashion,4852.75,16.7,UPI,Delivered,2.0,5.0,Referral,4852.75,810.41,4042.34,0,0,2025-11,Q4
+ORD10148,CUST1075,2025-11-25,North,Jaipur,Loyal,Grocery,212.11,5.2,NET BANKING,Cancelled,,4.0,Referral,212.11,11.03,0.0,0,1,2025-11,Q4
+ORD10181,CUST1141,2025-11-25,South,Kochi,New,Beauty,2116.57,13.5,COD,Delivered,9.0,4.0,Youtube,2116.57,285.74,1830.83,0,0,2025-11,Q4
+ORD10531,CUST1098,2025-11-25,West,Mumbai,New,Beauty,1302.62,13.3,NET BANKING,Delivered,2.0,5.0,Marketplace,1302.62,173.25,1129.37,0,0,2025-11,Q4
+ORD10058,CUST1072,2025-11-26,North,Lucknow,Loyal,Home & Kitchen,9676.87,9.9,NET BANKING,Delivered,2.0,2.0,Referral,9676.87,958.01,8718.86,0,0,2025-11,Q4
+ORD10098,CUST1169,2025-11-26,West,Pune,Loyal,Home & Kitchen,9088.78,4.1,WALLET,Delivered,4.0,3.0,Referral,9088.78,372.64,8716.14,0,0,2025-11,Q4
+ORD10279,CUST1076,2025-11-26,North,Jaipur,Loyal,Home & Kitchen,9775.55,1.9,WALLET,Delivered,5.0,3.0,Referral,9775.55,185.74,9589.81,0,0,2025-11,Q4
+ORD10043,CUST1061,2025-11-27,North,Delhi,Returning,Grocery,382.48,0.0,UPI,Delivered,7.0,3.0,Instagram,382.48,0.0,382.48,0,0,2025-11,Q4
+ORD10082,CUST1180,2025-11-27,South,Kochi,Returning,Grocery,1885.12,6.2,NET BANKING,Delivered,8.0,4.0,Marketplace,1885.12,116.88,1768.24,0,0,2025-11,Q4
+ORD10106,CUST1037,2025-11-27,West,Pune,New,Grocery,1742.51,5.3,Debit Card,Delivered,7.0,4.0,Email,1742.51,92.35,1650.16,0,0,2025-11,Q4
+ORD10605,CUST1164,2025-11-28,South,Hyderabad,New,Electronics,23063.06,18.6,UPI,Delivered,4.0,5.0,Marketplace,23063.06,4289.73,18773.33,0,0,2025-11,Q4
+ORD10253,CUST1053,2025-11-29,East,Patna,New,Sports,1353.57,13.1,Debit Card,Delivered,3.0,3.0,Google Search,1353.57,177.32,1176.25,0,0,2025-11,Q4
+ORD10373,CUST1054,2025-11-29,North,Delhi,New,Home & Kitchen,3039.87,11.6,NET BANKING,Delivered,4.0,4.0,Instagram,3039.87,352.62,2687.25,0,0,2025-11,Q4
+ORD10516,CUST1170,2025-11-29,South,Hyderabad,New,Fashion,4318.58,10.8,Credit Card,Delivered,8.0,3.0,Instagram,4318.58,466.41,3852.17,0,0,2025-11,Q4
+ORD10146,CUST1052,2025-11-30,South,Kochi,New,Beauty,1003.29,11.9,NET BANKING,Delivered,5.0,3.0,Google Search,1003.29,119.39,883.9,0,0,2025-11,Q4
+ORD10342,CUST1058,2025-11-30,West,Surat,Loyal,Beauty,726.96,9.9,COD,Delivered,2.0,4.0,Referral,726.96,71.97,654.99,0,0,2025-11,Q4
+ORD10343,CUST1164,2025-12-01,South,Hyderabad,New,Electronics,13671.08,10.9,UPI,Cancelled,,4.0,Marketplace,13671.08,1490.15,0.0,0,1,2025-12,Q4
+ORD10542,CUST1161,2025-12-01,South,Kochi,Returning,Home & Kitchen,7531.12,9.8,UPI,Delivered,7.0,4.0,Email,7531.12,738.05,6793.07,0,0,2025-12,Q4
+ORD10071,CUST1027,2025-12-02,South,Kochi,Returning,Electronics,6179.43,3.6,Credit Card,Delivered,3.0,4.0,Email,6179.43,222.46,5956.97,0,0,2025-12,Q4
+ORD10363,CUST1155,2025-12-02,South,Bengaluru,Returning,Sports,4005.46,15.2,WALLET,Returned,,2.0,Referral,4005.46,608.83,0.0,1,0,2025-12,Q4
+ORD10491,CUST1094,2025-12-02,West,Ahmedabad,Returning,Electronics,17736.16,15.6,UPI,Delivered,9.0,4.0,Referral,17736.16,2766.84,14969.32,0,0,2025-12,Q4
+ORD10601,CUST1167,2025-12-02,North,Lucknow,Returning,Grocery,936.17,6.2,COD,Delivered,8.0,5.0,Instagram,936.17,58.04,878.13,0,0,2025-12,Q4
+ORD10191,CUST1012,2025-12-03,South,Bengaluru,Returning,Sports,4263.36,21.7,Credit Card,Delivered,2.0,4.0,Youtube,4263.36,925.15,3338.21,0,0,2025-12,Q4
+ORD10032,CUST1156,2025-12-04,East,Patna,New,Grocery,663.66,8.0,WALLET,Delivered,4.0,3.0,Email,663.66,53.09,610.57,0,0,2025-12,Q4
+ORD10365,CUST1159,2025-12-04,West,Ahmedabad,New,Home & Kitchen,6618.93,19.1,UPI,Delivered,5.0,3.0,Email,6618.93,1264.22,5354.71,0,0,2025-12,Q4
+ORD10169,CUST1154,2025-12-05,East,Guwahati,Returning,Grocery,2072.2,8.8,COD,Delivered,5.0,4.0,Referral,2072.2,182.35,1889.85,0,0,2025-12,Q4
+ORD10300,CUST1026,2025-12-05,East,Kolkata,New,Fashion,4881.23,18.5,Debit Card,Returned,,1.0,Instagram,4881.23,903.03,0.0,1,0,2025-12,Q4
+ORD10351,CUST1174,2025-12-06,West,Surat,New,Fashion,3796.28,8.8,Debit Card,Delivered,4.0,3.0,Referral,3796.28,334.07,3462.21,0,0,2025-12,Q4
+ORD10358,CUST1134,2025-12-06,East,Patna,New,Beauty,1930.07,17.7,Credit Card,Delivered,8.0,3.0,Google Search,1930.07,341.62,1588.45,0,0,2025-12,Q4
+ORD10378,CUST1166,2025-12-07,East,Guwahati,New,Home & Kitchen,2594.8,14.6,COD,Delivered,2.0,3.0,Google Search,2594.8,378.84,2215.96,0,0,2025-12,Q4
+ORD10479,CUST1141,2025-12-08,South,Kochi,New,Home & Kitchen,2726.83,9.2,UPI,Delivered,5.0,4.0,Youtube,2726.83,250.87,2475.96,0,0,2025-12,Q4
+ORD10151,CUST1157,2025-12-09,East,Patna,New,Grocery,2257.05,26.7,Credit Card,Delivered,3.0,3.0,Referral,2257.05,602.63,1654.42,0,0,2025-12,Q4
+ORD10357,CUST1168,2025-12-09,South,Kochi,New,Fashion,3640.01,16.8,NET BANKING,Delivered,7.0,3.0,Referral,3640.01,611.52,3028.49,0,0,2025-12,Q4
+ORD10009,CUST1112,2025-12-10,North,Jaipur,New,Beauty,1575.83,7.3,Credit Card,Delivered,3.0,3.0,Youtube,1575.83,115.04,1460.79,0,0,2025-12,Q4
+ORD10175,CUST1155,2025-12-10,South,Bengaluru,Returning,Home & Kitchen,7937.41,15.4,COD,Delivered,5.0,4.0,Referral,7937.41,1222.36,6715.05,0,0,2025-12,Q4
+ORD10348,CUST1141,2025-12-10,South,Kochi,New,Home & Kitchen,2343.63,11.3,UPI,Returned,,3.0,Youtube,2343.63,264.83,0.0,1,0,2025-12,Q4
+ORD10375,CUST1137,2025-12-10,East,Kolkata,New,Fashion,4296.59,10.2,Credit Card,Delivered,2.0,4.0,Marketplace,4296.59,438.25,3858.34,0,0,2025-12,Q4
+ORD10037,CUST1143,2025-12-11,West,Pune,Returning,Fashion,4036.14,18.0,NET BANKING,Delivered,6.0,4.0,Email,4036.14,726.51,3309.63,0,0,2025-12,Q4
+ORD10159,CUST1131,2025-12-11,East,Patna,New,Fashion,654.92,17.3,WALLET,Delivered,6.0,4.0,Youtube,654.92,113.3,541.62,0,0,2025-12,Q4
+ORD10220,CUST1101,2025-12-11,West,Mumbai,Returning,Home & Kitchen,3521.57,11.8,WALLET,Returned,,3.0,Youtube,3521.57,415.55,0.0,1,0,2025-12,Q4
+ORD10036,CUST1120,2025-12-12,West,Surat,Returning,Sports,1273.16,10.5,COD,Cancelled,,4.0,Youtube,1273.16,133.68,0.0,0,1,2025-12,Q4
+ORD10243,CUST1077,2025-12-13,West,Ahmedabad,Returning,Electronics,18970.82,12.5,UPI,Delivered,4.0,4.0,Google Search,18970.82,2371.35,16599.47,0,0,2025-12,Q4
+ORD10087,CUST1137,2025-12-14,East,Kolkata,New,Electronics,23236.25,5.0,NET BANKING,Returned,,3.0,Marketplace,23236.25,1161.81,0.0,1,0,2025-12,Q4
+ORD10105,CUST1164,2025-12-14,South,Hyderabad,New,Sports,5712.47,12.4,UPI,Delivered,4.0,4.0,Marketplace,5712.47,708.35,5004.12,0,0,2025-12,Q4
+ORD10170,CUST1077,2025-12-14,West,Ahmedabad,Returning,Fashion,2959.9,10.1,NET BANKING,Delivered,8.0,4.0,Google Search,2959.9,298.95,2660.95,0,0,2025-12,Q4
+ORD10422,CUST1034,2025-12-14,West,Pune,Returning,Grocery,1416.32,4.7,NET BANKING,Delivered,8.0,3.0,Google Search,1416.32,66.57,1349.75,0,0,2025-12,Q4
+ORD10455,CUST1143,2025-12-14,West,Pune,Returning,Sports,1916.43,1.3,NET BANKING,Delivered,5.0,3.0,Email,1916.43,24.91,1891.52,0,0,2025-12,Q4
+ORD10521,CUST1072,2025-12-14,North,Lucknow,Loyal,Electronics,11248.39,8.9,COD,Delivered,5.0,3.0,Referral,11248.39,1001.11,10247.28,0,0,2025-12,Q4
+ORD10114,CUST1148,2025-12-15,North,Delhi,Returning,Electronics,23386.83,17.7,Credit Card,Delivered,7.0,4.0,Referral,23386.83,4139.47,19247.36,0,0,2025-12,Q4
+ORD10156,CUST1141,2025-12-15,South,Kochi,New,Sports,4664.43,8.3,NET BANKING,Delivered,3.0,4.0,Youtube,4664.43,387.15,4277.28,0,0,2025-12,Q4
+ORD10439,CUST1145,2025-12-15,North,Lucknow,Returning,Home & Kitchen,2642.5,15.7,NET BANKING,Delivered,9.0,3.0,Email,2642.5,414.87,2227.63,0,0,2025-12,Q4
+ORD10442,CUST1088,2025-12-16,South,Chennai,Loyal,Electronics,27402.58,23.1,Credit Card,Returned,,2.0,Marketplace,27402.58,6330.0,0.0,1,0,2025-12,Q4
+ORD10120,CUST1161,2025-12-17,South,Kochi,Returning,Home & Kitchen,5991.02,0.0,Debit Card,Delivered,8.0,3.0,Email,5991.02,0.0,5991.02,0,0,2025-12,Q4
+ORD10471,CUST1161,2025-12-17,South,Kochi,Returning,Electronics,18772.75,19.9,Debit Card,Returned,,2.0,Email,18772.75,3735.78,0.0,1,0,2025-12,Q4
+ORD10603,CUST1141,2025-12-17,South,Kochi,New,Electronics,1988.17,0.0,Debit Card,Delivered,9.0,5.0,Youtube,1988.17,0.0,1988.17,0,0,2025-12,Q4
+ORD10050,CUST1169,2025-12-18,West,Pune,Loyal,Home & Kitchen,5962.87,6.6,COD,Delivered,3.0,3.0,Referral,5962.87,393.55,5569.32,0,0,2025-12,Q4
+ORD10394,CUST1150,2025-12-18,West,Surat,New,Electronics,20631.18,4.8,NET BANKING,Delivered,6.0,5.0,Marketplace,20631.18,990.3,19640.88,0,0,2025-12,Q4
+ORD10212,CUST1003,2025-12-19,North,Delhi,Returning,Electronics,6728.42,6.8,COD,Delivered,5.0,4.0,Instagram,6728.42,457.53,6270.89,0,0,2025-12,Q4
+ORD10547,CUST1015,2025-12-19,West,Ahmedabad,New,Electronics,17999.97,8.2,NET BANKING,Cancelled,,4.0,Google Search,17999.97,1476.0,0.0,0,1,2025-12,Q4
+ORD10136,CUST1147,2025-12-20,South,Hyderabad,New,Sports,1103.43,0.4,COD,Delivered,5.0,3.0,Youtube,1103.43,4.41,1099.02,0,0,2025-12,Q4
+ORD10140,CUST1143,2025-12-20,West,Pune,Returning,Fashion,4729.83,10.6,Debit Card,Delivered,9.0,1.0,Email,4729.83,501.36,4228.47,0,0,2025-12,Q4
+ORD10376,CUST1069,2025-12-20,West,Mumbai,New,Beauty,649.62,14.1,Credit Card,Delivered,6.0,2.0,Instagram,649.62,91.6,558.02,0,0,2025-12,Q4
+ORD10453,CUST1081,2025-12-20,West,Surat,New,Grocery,854.08,17.8,UPI,Delivered,4.0,5.0,Email,854.08,152.03,702.05,0,0,2025-12,Q4
+ORD10502,CUST1020,2025-12-20,North,Chandigarh,Returning,Beauty,2419.13,10.4,NET BANKING,Delivered,3.0,5.0,Referral,2419.13,251.59,2167.54,0,0,2025-12,Q4
+ORD10602,CUST1173,2025-12-20,East,Kolkata,New,Beauty,2255.08,20.5,Debit Card,Delivered,4.0,3.0,Email,2255.08,462.29,1792.79,0,0,2025-12,Q4
+ORD10190,CUST1085,2025-12-21,West,Mumbai,Loyal,Home & Kitchen,8772.55,4.4,Debit Card,Delivered,9.0,4.0,Referral,8772.55,385.99,8386.56,0,0,2025-12,Q4
+ORD10204,CUST1085,2025-12-22,West,Mumbai,Loyal,Fashion,3107.78,10.7,COD,Delivered,5.0,4.0,Referral,3107.78,332.53,2775.25,0,0,2025-12,Q4
+ORD10214,CUST1037,2025-12-23,West,Pune,New,Fashion,1977.11,18.4,Debit Card,Delivered,9.0,3.0,Email,1977.11,363.79,1613.32,0,0,2025-12,Q4
+ORD10546,CUST1017,2025-12-23,South,Chennai,New,Fashion,1017.91,17.0,NET BANKING,Delivered,5.0,4.0,Google Search,1017.91,173.04,844.87,0,0,2025-12,Q4
+ORD10186,CUST1004,2025-12-24,North,Delhi,New,Electronics,17832.68,24.2,Credit Card,Delivered,8.0,4.0,Email,17832.68,4315.51,13517.17,0,0,2025-12,Q4
+ORD10269,CUST1034,2025-12-25,West,Pune,Returning,Electronics,7594.0,4.6,Debit Card,Delivered,7.0,3.0,Google Search,7594.0,349.32,7244.68,0,0,2025-12,Q4
+ORD10595,CUST1029,2025-12-25,West,Mumbai,Loyal,Home & Kitchen,10591.54,8.6,COD,Delivered,5.0,4.0,Youtube,10591.54,910.87,9680.67,0,0,2025-12,Q4
+ORD10052,CUST1153,2025-12-26,West,Surat,Returning,Home & Kitchen,4410.21,12.8,WALLET,Delivered,3.0,4.0,Marketplace,4410.21,564.51,3845.7,0,0,2025-12,Q4
+ORD10291,CUST1079,2025-12-26,North,Lucknow,Returning,Beauty,1023.65,7.6,NET BANKING,Returned,,2.0,Instagram,1023.65,77.8,0.0,1,0,2025-12,Q4
+ORD10440,CUST1008,2025-12-26,West,Surat,New,Home & Kitchen,2764.69,15.0,Debit Card,Delivered,5.0,4.0,Instagram,2764.69,414.7,2349.99,0,0,2025-12,Q4
+ORD10435,CUST1071,2025-12-27,South,Chennai,New,Grocery,978.85,11.9,UPI,Delivered,3.0,4.0,Referral,978.85,116.48,862.37,0,0,2025-12,Q4
+ORD10428,CUST1095,2025-12-28,East,Guwahati,Returning,Home & Kitchen,4662.59,20.9,COD,Cancelled,,3.0,Instagram,4662.59,974.48,0.0,0,1,2025-12,Q4
+ORD10484,CUST1050,2025-12-28,East,Kolkata,New,Electronics,10186.47,26.0,NET BANKING,Delivered,9.0,4.0,Youtube,10186.47,2648.48,7537.99,0,0,2025-12,Q4
+ORD10172,CUST1107,2025-12-29,West,Surat,New,Fashion,1778.49,26.8,COD,Delivered,4.0,3.0,Youtube,1778.49,476.64,1301.85,0,0,2025-12,Q4
+ORD10013,CUST1113,2025-12-30,East,Bhubaneswar,New,Grocery,1288.07,1.0,Debit Card,Delivered,4.0,3.0,Google Search,1288.07,12.88,1275.19,0,0,2025-12,Q4
+ORD10111,CUST1089,2025-12-30,North,Lucknow,New,Beauty,1738.99,15.7,Debit Card,Delivered,4.0,4.0,Marketplace,1738.99,273.02,1465.97,0,0,2025-12,Q4
+ORD10323,CUST1166,2025-12-31,East,Guwahati,New,Electronics,19579.2,13.3,COD,Delivered,6.0,3.0,Google Search,19579.2,2604.03,16975.17,0,0,2025-12,Q4
+ORD10372,CUST1036,2025-12-31,West,Mumbai,New,Fashion,3619.07,8.5,Credit Card,Delivered,5.0,4.0,Referral,3619.07,307.62,3311.45,0,0,2025-12,Q4
+ORD10575,CUST1146,2025-12-31,East,Bhubaneswar,New,Grocery,1428.64,16.2,UPI,Delivered,9.0,3.0,Instagram,1428.64,231.44,1197.2,0,0,2025-12,Q4
