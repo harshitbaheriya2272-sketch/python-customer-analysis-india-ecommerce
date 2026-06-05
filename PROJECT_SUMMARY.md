@@ -1,10 +1,15 @@
 # Project Summary
 
-Project: Python Data Cleaning and Customer Analysis
+## Project
 
-Dataset: Fictional India e-commerce customer orders
+Python Data Cleaning and Customer Analysis
 
-Tools used:
+## Dataset
+
+Fictional India e-commerce customer orders.
+
+## Tools
+
 - Python
 - Pandas
 - Matplotlib
@@ -12,7 +17,8 @@ Tools used:
 - Customer analysis
 - Business reporting
 
-Key KPIs:
+## KPIs
+
 - Total orders: 620
 - Total customers: 174
 - Delivered orders: 499
@@ -21,7 +27,8 @@ Key KPIs:
 - Return rate: 12.5%
 - Cancellation rate: 7.2%
 
-Main findings:
+## Findings
+
 1. Electronics is the strongest revenue category, contributing 1,134,780 in net revenue.
 2. North is the highest revenue region with 656,923 in net revenue.
 3. Marketplace is the top acquisition channel, generating 431,254 in net revenue.

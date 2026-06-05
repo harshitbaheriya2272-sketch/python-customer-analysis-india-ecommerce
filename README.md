@@ -1,10 +1,10 @@
 # Python Data Cleaning and Customer Analysis
 
-This is a beginner-friendly but professional data analytics portfolio project.
+This project analyzes a fictional India e-commerce customer order dataset using Python.
 
-The project uses a fictional India e-commerce customer-order dataset. The goal is to clean messy raw data, analyze customer and sales behavior, create charts, and write business recommendations.
+The main goal was to practice a complete data analyst workflow: cleaning messy order data, creating useful business columns, summarizing performance, building charts, and preparing a short PDF report.
 
-## Business Questions
+## Questions I Worked On
 
 1. Which product categories generate the most net revenue?
 2. Which regions perform best?
@@ -19,8 +19,7 @@ The project uses a fictional India e-commerce customer-order dataset. The goal i
 - Pandas
 - Matplotlib
 - ReportLab
-- CSV
-- Business analysis
+- CSV files
 
 ## Project Structure
 
@@ -46,11 +45,11 @@ report/         PDF report and preview image
 
 ## Business Recommendations
 
-- Focus growth campaigns on the highest revenue category.
-- Improve return control for categories with higher return rates.
-- Use the top acquisition channel as a campaign benchmark.
-- Build retention campaigns for high-value customers.
-- Monitor monthly revenue and order trends before festive-season demand.
+- Electronics should be watched closely because it brings the highest revenue.
+- Categories with higher return rates need better product checks, descriptions, or customer support.
+- Marketplace is the strongest acquisition channel, so it can be used as a benchmark for other channels.
+- High-value customers should be targeted with retention offers instead of giving broad discounts to everyone.
+- Monthly trends should be reviewed before festive-season demand planning.
 
 ## How To Run
 

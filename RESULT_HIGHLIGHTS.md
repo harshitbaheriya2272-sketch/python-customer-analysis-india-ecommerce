@@ -4,32 +4,32 @@
 
 | category       |   orders |      net_revenue |   return_rate |
 |:---------------|---------:|-----------------:|--------------:|
-| Electronics    |      135 |      1.13478e+06 |     0.117647  |
-| Home & Kitchen |      106 | 368631           |     0.160377  |
-| Fashion        |      141 | 293931           |     0.161972  |
-| Sports         |       60 | 133336           |     0.0833333 |
-| Grocery        |      100 | 108434           |     0.09      |
-| Beauty         |       78 |  85963           |     0.102564  |
+| Electronics    |      135 |        1,134,780 |         11.8% |
+| Home & Kitchen |      106 |          368,631 |         16.0% |
+| Fashion        |      141 |          293,931 |         16.2% |
+| Sports         |       60 |          133,336 |          8.3% |
+| Grocery        |      100 |          108,434 |          9.0% |
+| Beauty         |       78 |           85,963 |         10.3% |
 
 ## Revenue by Region
 
 | region   |   orders |   net_revenue |   avg_rating |
 |:---------|---------:|--------------:|-------------:|
-| North    |      182 |        656923 |      3.38462 |
-| South    |      178 |        597882 |      3.52247 |
-| West     |      141 |        488188 |      3.55319 |
-| East     |      119 |        382082 |      3.30579 |
+| North    |      182 |       656,923 |          3.4 |
+| South    |      178 |       597,882 |          3.5 |
+| West     |      141 |       488,188 |          3.6 |
+| East     |      119 |       382,082 |          3.3 |
 
 ## Revenue by Acquisition Channel
 
 | acquisition_channel   |   customers |   net_revenue |
 |:----------------------|------------:|--------------:|
-| Marketplace           |          30 |        431254 |
-| Referral              |          30 |        404249 |
-| Google Search         |          29 |        392392 |
-| Email                 |          26 |        336645 |
-| Youtube               |          30 |        289479 |
-| Instagram             |          29 |        271057 |
+| Marketplace           |          30 |       431,254 |
+| Referral              |          30 |       404,249 |
+| Google Search         |          29 |       392,392 |
+| Email                 |          26 |       336,645 |
+| Youtube               |          30 |       289,479 |
+| Instagram             |          29 |       271,057 |
 
 ## Top Customers
 
